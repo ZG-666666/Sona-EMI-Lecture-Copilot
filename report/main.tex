@@ -1,0 +1,373 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+\usepackage{booktabs,tabularx,graphicx,amsmath,amssymb,enumitem,microtype,xcolor,multirow}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{xeCJK}
+  \IfFontExistsTF{Microsoft YaHei}{\setCJKmainfont{Microsoft YaHei}}{\setCJKmainfont{FandolSong-Regular}}
+\fi
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=green!40!black]{hyperref}
+\usepackage{url}
+
+\input{user_study_data}
+
+\makeatletter
+\renewcommand{\@noticestring}{CUHK-Shenzhen CSC5051 / CSC6052 / MDS5110 Natural Language Processing, Fall 2026 --- Final Project Report (Track H).}
+\makeatother
+
+\title{Sona (formerly LectureLens): Slide-Grounded Live Lecture Translation and Confusion Anchoring for EMI Classrooms}
+
+\author{
+  Zang Gao\\
+  CUHK-Shenzhen (226040198)\\
+  \texttt{15516067276@163.com}
+  \And
+  Siying Chen\\
+  CUHK-Shenzhen (225040309)\\
+  School of Data Science
+  \And
+  Ziyu Kuang\\
+  CUHK-Shenzhen (225040349)\\
+  School of Data Science
+}
+
+\setlist{nosep,topsep=1.5pt,leftmargin=1.25em}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{6.5pt plus 2pt minus 2pt}
+\setlength{\intextsep}{5.5pt plus 2pt minus 2pt}
+\setlength{\floatsep}{5.5pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3.5pt}
+\setlength{\belowcaptionskip}{1pt}
+
+\begin{document}
+\maketitle
+\vspace{-6pt}
+
+\begin{abstract}
+\noindent Non-native students in English-medium instruction (EMI) STEM lectures lose focus switching among live translators, dense formula slides, dictionaries, and delayed notes. We ask whether grounding a streaming speech-to-Chinese cascade in the active slide improves term accuracy and tail latency at a sustainable campus unit cost. We built \textbf{Sona} (formerly \emph{LectureLens}), a deployed web and 4.84\,MB Android companion uniting slide-grounded streaming captions, zero-confirm cropping with 5-block semantic reflow, a two-tier offline dictionary, and $[-8\,\text{s}, +2\,\text{s}]$ audio-clock blind marking on an idempotent millipoint ledger. In a controlled two-seed ablation on live Volcengine SAUC~2.0 and \texttt{doubao-seed-2-1-lite-260915} APIs (118.62\,s CSC5051 audio, 12 terms), slide-glossary grounding raised finalized Chinese term accuracy under 12\,dB reverberation from 66.7\% to 75.0\% ($+$8.3\,pp) and cut P90 tail latency from 2.29\,s to 1.49\,s ($-$0.80\,s); on clean audio, it reduced median latency from 1.46\,s to 1.09\,s and boosted any-stream Chinese recall by $+$16.7\,pp, though a strict trace audit showed both extra hits occurred only in intermediate drafts (final-only parity at 75.0\%). Variable API cost is \textyen 1.14/h (25.9\%--32.6\% gross margin after 6\% channel fees). In a 10-student Mom Test and live trial across 7 majors, 60\% (6/10) reported they would be ``very disappointed'' without Sona and 80\% (8/10) expressed willingness to pay, while exposing our key limitations: residual ASR errors on coined terms and heavy accents, and layout shifts on dense uploaded decks.
+\end{abstract}
+
+\section{Introduction and Motivation}
+\label{sec:intro}
+
+Can grounding live speech recognition and translation in the active lecture slide keep non-native students aligned with technical terms and formulas while maintaining positive gross margin below \textyen 1.25 per lecture hour? That single question guides our Track~H prototype.
+
+In EMI courses such as CSC5051 (Natural Language Processing), students rarely fail on conversational English. They fail on \emph{cognitive switching}: hearing fast domain terms (\emph{Rotary Position Embedding}, \emph{PagedAttention}), parsing equations on a tilted screen, checking unfamiliar words, and noticing a confusing negation (\emph{not sufficient}) three seconds too late. General translators (e.g., Doubao, Yuanbao, iFlytek) treat speech as an ungrounded monologue: they ignore the active slide, output undifferentiated walls of text, corrupt equations during image-overlay translation, and bind ``mark'' actions to whichever caption line is finalized on screen.
+
+Sona anchors live audio, slide images, instant word lookup, and confusion marks to one timeline. Rather than training a heavier foundation model, we treat reliability and measured trade-offs as first-class NLP engineering problems. Our three contributions are:
+\begin{itemize}
+  \item \textbf{Controlled live-API grounding study.} We run a matched two-seed ablation on live Volcengine SAUC~2.0 and Ark streaming APIs (clean and 12\,dB noisy), auditing \emph{any-stream} versus strict \emph{final-only} accuracy to expose draft overwrites instead of inflating scores.
+  \item \textbf{Four evidence-backed pivots.} We replace formula-breaking bbox inpainting (11.53\,s) with 5-block mirror reflow; replace an 85-word table with a 0.93\,MB cache plus 770k-entry SQLite ECDICT (1.74\,ms mean); replace visible-row marks with a $[-8\,\text{s}, +2\,\text{s}]$ audio-clock window; and replace a BYOK/180-point cliff with a 300-point three-bucket ledger.
+  \item \textbf{Red-teamed, user-validated Track~H prototype.} Sona runs live on Railway and as a 4.84\,MB Android APK, backed by 38/38 automated tests, a unit-economics ledger, zero-key replay traces, and $N{=}10$ Mom Test interviews across 7 majors (60\% Sean Ellis PMF, 80\% positive WTP).
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+
+We organize prior work into three themes to pinpoint the gap Sona fills between lab models and classroom tools.
+
+\textbf{Contextual ASR and simultaneous translation.} End-to-end speech models like Whisper \citep{radford2023whisper} offer strong offline robustness, while streaming ASR benefits from contextual biasing over domain term lists \citep{pundrik2018contextual}. Simultaneous MT (SimulMT) frameworks like wait-$k$ decoding \citep{ma2019stacl} expose the core latency--quality trade-off between waiting for clauses and emitting flickering drafts. Commercial speech-to-speech endpoints, however, expose little control over per-slide glossaries, clickable word lookup, or per-second billing.
+
+\textbf{Scientific document and slide translation.} Extraction tools like MinerU \citep{wang2024mineru} parse PDFs with math formulas into structured Markdown and LaTeX instead of overwriting raster pixels. In our tests, vision-language bounding-box (bbox) overlay translation corrupted subscripts, brackets, and arrows while taking 11.53\,s per page. Structured reflow preserves symbols cleanly but must preserve the projected slide's visual reading order to protect spatial memory.
+
+\textbf{Grounded educational AI systems.} Recent evidence warns that unguarded generative AI can harm learning when treated as an answer oracle \citep{bastani2025generative}. Open-source tutors like DeepTutor \citep{hku2025deeptutor} ground Q\&A in static course corpora with citations and memory, yet operate asynchronously after class and ignore live acoustic lag, oblique slide photos, and student payment friction. \emph{The gap Sona fills} is a unified, low-latency, slide-grounded \emph{live} capture-and-review pipeline engineered under real API budgets and mobile platform boundaries.
+
+\section{System Architecture and Method}
+\label{sec:method}
+
+Figure~\ref{fig:arch} outlines Sona across three classroom phases---\emph{before class} (deck parsing, reflow, term extraction), \emph{during class} (16\,kHz audio clock, cascade ASR/MT, blind marking, dictionary lookup, ad-hoc photo capture), and \emph{after class} (jump-back review, summary, export)---atop one idempotent billing and isolation core. Subsections~\ref{sec:cascade}--\ref{sec:ledger} explain each component and why simpler alternatives failed.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.73\textwidth]{figures/fig1_architecture.png}
+  \caption{Sona architecture across three classroom phases anchored by a single 16\,kHz audio clock, underpinned by the three-bucket millipoint ledger and session-isolation core (38/38 tests passing).}
+  \label{fig:arch}
+\end{figure}
+
+\subsection{Slide-Grounded Streaming Cascade and SAUC Protocol}
+\label{sec:cascade}
+\textbf{Why a cascade over end-to-end AST?} End-to-end speech-to-speech APIs bill by audio and output tokens (\textyen 80--300/M tokens on Volcengine) and restrict mid-stream glossary control. Pairing \textbf{Volcengine SAUC~2.0} (\texttt{volc.seedasr.sauc.duration}, \textyen 1.00/h) with \textbf{Ark \texttt{doubao-seed-2-1-lite-260915}} clause MT (est.\ \textyen 0.14/h) cuts variable cost several-fold while enabling per-slide glossary prompts and clickable English terms.
+
+An inline \texttt{Blob} \texttt{AudioWorklet} performs 48\,kHz$\rightarrow$16\,kHz box-filter anti-alias downsampling into 80\,ms Int16 PCM frames over WSS, with \texttt{MediaSession}, Screen Wake Lock \citep{mdn2024wakelock}, and \texttt{IndexedDB} draft backup. On the server, \texttt{VolcSAUCStreamSession} sets \texttt{end\_window\_size=800} and tracks each \texttt{utterance} by its \texttt{definite} flag to prevent duplicate splits. Critically, SAUC~v3 rejects comma-separated hotword strings with error \texttt{55000000}; Sona JSON-serializes up to 40 deduplicated deck hotwords inside \texttt{corpus.context} (\texttt{\{"hotwords":[\{"word":\dots\}],"context\_type":"dialog\_ctx"\}}).
+
+\texttt{ClauseTranslationScheduler} triggers streaming Chinese MT after $+$3 new English words or 0.50\,s without cancelling in-flight drafts until \texttt{final=True} (preventing first-character freezes during fast speech), followed by an automatic tail catch-up call. Rows split locked black prefixes from gray drafts (\texttt{\#626873}, WCAG~2.2 contrast 5.60:1 vs.\ 2.79:1 for light gray \citep{w3c2023wcag}). Strict \texttt{utterance\_id}$\rightarrow$\texttt{seg\_id} routing plus \texttt{is\_mostly\_chinese()} skips redundant MT on Chinese speech so code-switching never bleeds across rows.
+
+\subsection{Zero-Confirm Perspective Crop, 5-Block Reflow, and Two-Tier Dictionary}
+\label{sec:reflow}
+\textbf{Why 5-block reflow over bbox overlay?} Bbox inpainting took 11.53\,s and broke formulas and arrows (Figure~\ref{fig:pivots}a). Sona uses a zero-dependency stdlib parser (\texttt{zipfile}+\texttt{xml.etree}) for \texttt{.pptx/.docx/.txt} (with client PDF.js fallback for scanned PDFs). Ad-hoc lecture photos pass through a client homography rectifier in 51--87\,ms without pausing recording (Figure~\ref{fig:pivots}b). The VLM prompt enforces exact top-to-bottom slide order across five blocks (\texttt{prose}, \texttt{formula}, \texttt{table}, \texttt{steps}, \texttt{callout}), paired with \texttt{\_repair\_llm\_json\_escapes()} so raw LaTeX tokens (\texttt{\textbackslash frac}, \texttt{\textbackslash cdots}) never throw \texttt{Invalid \textbackslash escape}. The reader defaults to pure Chinese reflow below (or beside on $\geq$900\,px desktop) the original image, with a one-tap full-block bilingual toggle.
+
+\textbf{Why a two-tier dictionary?} Online LLM lookups lag mid-lecture, while our initial 85-word table missed core STEM vocabulary. We compressed 26,950 high-frequency/exam/academic headwords and 25,015 inflections from ECDICT into \texttt{web/dict\_core.json.gz} (0.93\,MB, isolated Service Worker cache) for zero-network popups, backed by an NLP/MLLM override map (\emph{hallucination}, \emph{modality}, \emph{orthogonality}) and a 770,238-entry SQLite ECDICT index. Optional AI context cards use a 256-entry LRU cache and hide their button after rendering.
+
+\subsection{Hardware Audio-Clock Blind Marking \texorpdfstring{($[-8\,\text{s}, +2\,\text{s}]$)}{([-8s, +2s])}}
+\label{sec:mark}
+Because ASR and MT lag live speech, binding a tap to the last visible line tags the \emph{previous} sentence. Sona stamps ``Mark Just Now'' on the 16\,kHz sample clock ($t_{\text{tap}} = t_{\text{base}} + \text{samples}/16000$), stores $[\max(0, t_{\text{tap}}-8),\, t_{\text{tap}}+2]$ even offline or pre-caption, and calls \texttt{bind\_mark\_to\_segments()} to attach all overlapping segments (\texttt{matched\_seg\_ids}) for lossless review and one-tap undo.
+
+\subsection{Managed Monetization and Cross-Model Red-Team Hardening}
+\label{sec:ledger}
+\textbf{Why a managed pool over BYOK?} Non-CS students will not register cloud keys. Sona uses one non-expiring pool (\textyen 1 = 100\,pts: 3\,pts/min audio, 1\,pt/slide, 2\,pts/photo, 0\,pts lookup). An adversarial GPT red-team audit of our v5 spec caught five defects fixed in v5.1: (1)~\emph{session bleed} $\rightarrow$ \texttt{liveRun}/\texttt{viewSession} isolation in one classroom container; (2)~\emph{3\,pt start vs.\ 15\,pt hold conflict} $\rightarrow$ integer SQLite \texttt{BEGIN IMMEDIATE} \citep{sqlite2024transaction} three-bucket ledger (\texttt{available\_mp}, \texttt{held\_mp}, \texttt{charged\_mp}, 50\,mp/s, hold $\min(15\,\text{pt},\text{available})$); (3)~\emph{reconnect double-billing} $\rightarrow$ \texttt{(run\_id, seq)} dedup and single-receipt \texttt{stop()} \citep{aws2019idempotent}; (4)~\emph{concurrent page charges} $\rightarrow$ \texttt{(user\_id, doc\_id, page\_num)} lock; (5)~\emph{delete resurrection} $\rightarrow$ \texttt{deleted\_at} write barrier. Raising free signup points from 180 to \textbf{300} removes the 59\,m\,20\,s cliff inside a 90-minute lecture (270\,pts audio + 15 slides/photos).
+
+\section{Experimental Setup}
+\label{sec:setup}
+
+We evaluate Sona via controlled live-API ablations, micro-benchmarks, and Track~H startup validation (Python~3.10, Windows~11; APIs evaluated Dec~24, 2026: \texttt{volc.seedasr.sauc.duration} and \texttt{doubao-seed-2-1-lite-260915}).
+
+\textbf{Frozen benchmark.} \texttt{eval/build\_benchmark.py} (seed \texttt{20261203}) builds 12 syllabus-aligned CSC5051 slides (Lectures~4, 6, 11: Transformer \citep{vaswani2017attention}, RoPE \citep{su2024roformer}, DPO \citep{rafailov2023dpo}, GRPO \citep{shao2024deepseekmath}, FlashAttention \citep{dao2022flashattention}, PagedAttention \citep{kwon2023vllm}, etc.) paired with 12 spoken sentences (118.62\,s, 16\,kHz mono PCM, 2.2\,s pauses) under two conditions: \textbf{Clean} speech and \textbf{Noisy} reverberant audio (SNR $\approx$ 12\,dB).
+
+\textbf{Matched A/B design and audit.} Across two seeds ($s\in\{1,2\}$), \textbf{Variant~A} (\emph{No Slide}) and \textbf{Variant~B} (\emph{+Slide Corpus}) stream concurrently at 1.0$\times$ real time with identical 80\,ms chunks, prompts, and models. Variant~B differs only by injecting the deck's first 40 of 46 hotwords into SAUC \texttt{corpus.context} and updating the active-slide glossary at page boundaries. Scoring checks normalized substrings within $[t_{\text{start}}, t_{\text{end}}+12\,\text{s}]$. Beyond the original \emph{any-stream} check, we audit strict \emph{final-only} (\texttt{final=True}) hits to distinguish durable corrections from transient drafts. Raw traces enable zero-key replay (\texttt{--replay}).
+
+\textbf{Micro-benchmarks and field protocol.} \texttt{eval/run\_microbenchmarks.py} times 1,000 dictionary queries, 50 stdlib 5-slide \texttt{.pptx} parses, and blind-mark recall across delays $\Delta t \in \{-1.0, +0.5, \dots, +6.0\}$\,s on the live Clean-B trace. Teammates interviewed $N{=}10$ anonymized EMI students ($U1$--$U5$ by S.\ Chen, $U6$--$U10$ by Z.\ Kuang) across 7 majors following \emph{The Mom Test} \citep{fitzpatrick2013momtest} (past lecture failures first, then a 2-minute live mobile trial, Sean Ellis prompt, and tiered WTP check; full logs in Appendix~\ref{app:interviews}).
+
+\section{Results and Unit Economics}
+\label{sec:results}
+
+We report live-API ablations, component micro-benchmarks, unit economics, and the $N{=}10$ Mom Test field study.
+
+\subsection{Controlled Live-API Slide-Grounding Ablation}
+Table~\ref{tab:ablation} and Figure~\ref{fig:pivots}c summarize our two-seed results. On \textbf{Noisy} (12\,dB) audio, Variant~B raises finalized Chinese term accuracy from 66.7\% [58.3--75.0] to \textbf{75.0\%} (zero draft mismatch), increases bilingual hits from 8.0/12 to \textbf{9.0/12}, and cuts P90 tail latency from 2.29\,s to \textbf{1.49\,s} ($-$0.80\,s). The glossary consistently recovers \emph{Direct Preference Optimization} (A: \texttt{E.,E.} $\rightarrow$ B: \texttt{EZ,EZ}) and stabilizes \emph{FlashAttention} (A: \texttt{EZ,E.} $\rightarrow$ B: \texttt{EZ,EZ}). However, noisy EN recall drops (83.3\% $\rightarrow$ 75.0\%) as \emph{Rotary Position Embedding} shortens to \emph{position embedding} under hotword biasing (Section~\ref{sec:failures}).
+
+On \textbf{Clean} audio, Variant~B trims median latency from $+$1.46\,s to \textbf{$+$1.09\,s} ($-$0.37\,s; P90: 1.98\,s $\rightarrow$ 1.80\,s) and boosts \emph{any-stream} ZH accuracy from 75.0\% to \textbf{91.7\%} ($+$16.7\,pp, 2/2 seeds). Crucially, our \emph{final-only} audit exposed that both extra hits (\texttt{term\_02} \emph{RoPE}, \texttt{term\_03} \emph{Scaling Laws}) appeared only in intermediate drafts before being overwritten by finalized ASR errors (\emph{``replace absolute positioning''}, \emph{``scaling loss''}), tying finalized Clean accuracy at 75.0\% (9/12). Thus, glossaries help most when upstream ASR preserves a recognizable stem, and streaming benchmarks must audit finalized outputs separately.
+
+\begin{table}[t]
+\centering
+\caption{Two-seed live-API ablation (\texttt{volc.seedasr.sauc.duration} + \texttt{doubao-seed-2-1-lite-260915}, 118.62\,s, 12 terms, Dec~24, 2026). Brackets give [min--max] when non-zero; $^{\dagger}$two Clean-B ZH hits (\texttt{term\_02}, \texttt{term\_03}) were draft-only.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+Audio & Condition & EN Final & ZH Any & ZH Final & Bi.\ Hit & Med.\ Lat. & P90 Lat. \\
+\midrule
+Clean & Variant A (No Slide) & 75.0\% & 75.0\% & 75.0\% & 9.0/12 & $+$1.46\,s & $+$1.98\,s \\
+Clean & Variant B ($+$Slide Corpus) & 75.0\% & \textbf{91.7\%$^{\dagger}$} & 75.0\% & 9.0/12 & \textbf{$+$1.09\,s} & \textbf{$+$1.80\,s} \\
+\midrule
+Noisy (12\,dB) & Variant A (No Slide) & \textbf{83.3\%} & 66.7\% {\scriptsize[58.3--75.0]} & 66.7\% & 8.0/12 & \textbf{$+$1.13\,s} & $+$2.29\,s \\
+Noisy (12\,dB) & Variant B ($+$Slide Corpus) & 75.0\% & \textbf{75.0\%} & \textbf{75.0\%} & \textbf{9.0/12} & $+$1.14\,s & \textbf{$+$1.49\,s} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.63\textwidth]{figures/fig2_pivots_and_results.png}
+  \caption{Empirical pivots and live results. \textbf{(a)} Bbox overlay (11.53\,s, broken GRPO formula/arrows) vs.\ 5-block reflow. \textbf{(b)} Real tilted lecture photo rectified in 87\,ms alongside live mobile UI. \textbf{(c)} Two-seed live Volcengine ablation (Noisy-ZH gain vs.\ Clean draft-only caveat). \textbf{(d)} Blind-mark recall vs.\ delay $\Delta t$ on Clean-B.}
+  \label{fig:pivots}
+\end{figure}
+
+\subsection{Component Micro-Benchmarks and Blind-Mark Recall}
+Table~\ref{tab:micro} lists verified micro-benchmarks. In Figure~\ref{fig:pivots}d, the naive \emph{last-finalized subtitle} baseline hits \textbf{0/12} at $\Delta t=-1.0$\,s (tapping before utterance finalization), recovering to 9/12 only after the 2.2\,s pause. Keeping the full $[-8\,\text{s},+2\,\text{s}]$ window (\texttt{matched\_seg\_ids}) preserves \textbf{9/12 (100\% of ASR-hit terms)} across every delay in $[-1,+6]$\,s, while the \emph{single} primary-anchor heuristic (\texttt{prior[-1]}) drifts to 1/12 at $\Delta t\geq+3.0$\,s as the next sentence begins. Displaying all \texttt{matched\_seg\_ids} segments eliminates this drift.
+
+\begin{table}[t]
+\centering
+\caption{Component micro-benchmarks, engineering pivots, and automated verification.}
+\label{tab:micro}
+\footnotesize
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{l l X}
+\toprule
+Subsystem & Measured Result & Engineering Comparison / Note \\
+\midrule
+Slide translation & 5-block reflow (JSON) & Replaces 11.53\,s bbox overlay that broke formulas \\
+Photo auto-crop & 51--87\,ms client-side & 87\,ms on real 1500$\times$2000 tilted hall photo \\
+Deck parser (stdlib) & 1.09\,ms mean / 4.03\,ms P99 & 5-slide PPTX w/ table; zero third-party deps \\
+Two-tier dictionary & 0.93\,MB / 1.74\,ms mean & 26,950 core + 770,238 ECDICT (2.64\,ms P99)$^{\ddagger}$ \\
+Blind mark $[-8,+2]$\,s & \textbf{9/12 (100\% ASR-hit)} & Flat over $\Delta t \in [-1, +6]$\,s (naive: 0/12 at $-1$\,s) \\
+Android APK & 4.84\,MB (5,074,321\,B) & Standalone Kotlin + \texttt{ForegroundService} \\
+Automated suite & 38/38 OK & Includes 5 red-team fault drills (Appendix~\ref{app:repro}) \\
+\bottomrule
+\end{tabularx}
+\par\vspace{1.5pt}\raggedright{\scriptsize $^{\ddagger}$1,000 Python queries (50 multi-word catalog terms + 10 words): 233 academic override, 96 ECDICT SQLite, 671 multi-word phrases routed to glossary/LLM.}
+\end{table}
+
+\subsection{AI Unit Economics and Pricing Architecture}
+Table~\ref{tab:econ} derives unit economics directly from \texttt{lecturelens/billing.py} (180\,pts/h). The campus early-bird SKUs (50\% off \textyen 10/\textyen 24/\textyen 40 anchor prices) net \textyen 1.54--\textyen 1.69/h after Afdian's 6\% fee \citep{afdian2026faq}. Against \textyen 1.14/h variable COGS (\textyen 1.00/h SAUC~2.0 \citep{volc2026billing} + \textyen 0.14/h est.\ Ark MT/summary tokens), gross margin is \textbf{25.9\%--32.6\%}. A \textyen 30/month cloud container amortizes to \textyen 3.00 / \textyen 1.00 / \textyen 0.30 / \textyen 0.06 per user at 10 / 30 / 100 / 500 MAU; break-even on \texttt{tier\_12} (\textyen 0.42/h contribution) is $\approx$72 paid lecture-hours/month (6--10 active students).
+
+\begin{table}[t]
+\centering
+\caption{Track~H unit economics across deployed early-bird SKUs (50\% off anchor; 180\,pts/h; \textyen 30/mo container amortized separately).}
+\label{tab:econ}
+\footnotesize
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{l c c c c c c >{\raggedleft\arraybackslash}X}
+\toprule
+SKU & Price (Orig.) & Points & Hours & Gross/h & Net/h ($-$6\%) & Var.\ COGS/h & Margin \\
+\midrule
+\texttt{tier\_5} & \textyen 5 (\textyen 10) & 500 & 2.78\,h & \textyen 1.80 & \textyen 1.69 & \textyen 1.14 & \textbf{32.6\%} \\
+\texttt{tier\_12} & \textyen 12 (\textyen 24) & 1,300 & 7.22\,h & \textyen 1.66 & \textyen 1.56 & \textyen 1.14 & 27.0\% \\
+\texttt{tier\_20} & \textyen 20 (\textyen 40) & 2,200 & 12.22\,h & \textyen 1.64 & \textyen 1.54 & \textyen 1.14 & 25.9\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Mom Test Interviews and Campus Usability Trial \texorpdfstring{($N{=}10$)}{(N=10)}}
+Table~\ref{tab:users} summarizes 10 interviews across 7 majors (Appendix~\ref{app:interviews}). On past breakdowns, 7/10 lost the lecture thread splitting focus across slides, lookup, and notes, and 4/10 abandoned Doubao/iFlytek walls of text unlinked to equations ($U7$: \emph{``only a comfort recording''}). After live trials, \textbf{60.0\% (6/10)} answered ``very disappointed'' if Sona stopped (above Track~H's 40\% PMF bar; 40\% ``somewhat'', 0\% ``not''), and \textbf{80.0\% (8/10)} showed positive WTP: 4/10 chose a starter trial (\textyen 3 prompt anchor $\leftrightarrow$ \textyen 5 Afdian minimum SKU; $U7,U9$ upgrading to \textyen 10 for finals) and 4/10 chose \textyen 10--\textyen 20+ packs ($U2,U4,U5,U10$). $U3$ answered ``very disappointed'' yet preferred \textyen 18/month flat pricing, motivating an optional heavy-user monthly cap.
+
+\begin{table}[!ht]
+\centering
+\caption{Anonymized Mom Test and live trial ($N{=}10$, per \citet{fitzpatrick2013momtest}; Appendix~\ref{app:interviews}). $^{\S}$Tested \textyen 3/\textyen 10/\textyen 20 anchors ($\leftrightarrow$ live \textyen 5/\textyen 12/\textyen 20 SKUs).}
+\label{tab:users}
+\footnotesize
+\renewcommand{\arraystretch}{0.94}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l p{2.75cm} X p{1.85cm} p{2.25cm}}
+\toprule
+Cohort & Majors ($N$) & Top Past Pain Points & Very Disapp. & Positive WTP \\
+\midrule
+\UserStudyTableRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Failures, Limitations, and Compliance}
+\label{sec:failures}
+
+Lab traces and $N{=}10$ student trials converged on four concrete failure boundaries:
+\begin{itemize}
+  \item \textbf{Coined terms and heavy accents (\texttt{term\_10}, $U8,U9$).} \emph{PagedAttention} became \emph{``page detention''} (分页拘留) in \textbf{all 8 live runs}, and $U8,U9$ noted errors under heavy accents plus occasional generic word senses (the 40-hotword cap also dropped 6 of 46 deck terms).
+  \item \textbf{Hotword truncation and reflow shifts (\texttt{term\_02}, 5/10 users).} At 12\,dB noise, 40 \texttt{dialog\_ctx} hotwords shortened \emph{Rotary Position Embedding} in Variant~B (EN 0/2 vs.\ A 2/2). Five users noted slow large-deck uploads or minor formula/figure shifts, raw LaTeX in summaries ($U2$), and no history sort ($U5$).
+  \item \textbf{Protocol, mobile, and benchmark limits.} Benchmarking caught a SAUC~v3 bug (plain-text \texttt{corpus.context} threw \texttt{55000000}; fixed via JSON). Earlier builds fixed WebRTC aliasing (\texttt{v65}), row bleed (\texttt{v64}), and flagged \texttt{prior[-1]} drift at $\Delta t \geq 3$\,s (Figure~\ref{fig:pivots}d). Our audio set uses 12 synthesized sentences rather than 90-minute far-field lectures.
+  \item \textbf{Platform and payment gates.} Android mic focus preemption yields silent frames \citep{android2024sharing}; backgrounding drops Wake Lock \citep{mdn2024wakelock}; Afdian creator KYC required beta redeem codes.
+\end{itemize}
+
+\textbf{Compliance and privacy.} Under China's \emph{Interim Measures for Generative AI Services} (2023) \citep{cac2023genai} and PIPL minimization rules, Sona stores full audio locally in \texttt{IndexedDB}, streams only transient 16\,kHz frames for authenticated ASR, discloses AI summaries and cloud routing upfront, logs zero personal identifiers in Mom Test notes, and never redistributes copyrighted instructor slides.
+
+\clearpage
+\section*{Individual Contribution Statement}
+\textbf{Zang Gao (226040198):} Led overall product and commercial pricing architecture (managed compute pool, 300-point cliff-free onboarding, 50\% early-bird price anchors), production minimalist Web PWA refactoring (\texttt{v5.1}--\texttt{v66}) and standalone 4.84\,MB Android APK, backend Fast/Slow cascade (\texttt{volc\_sauc}, Ark clause MT, SQLite three-bucket ledger, idempotent runs, zero-dependency document parser), live Railway deployment, GPT red-team hardening (38/38 automated tests), controlled live-API ablations, micro-benchmarks, LaTeX report drafting, and sanitized GitHub release packaging.
+
+\textbf{Siying Chen (225040309):} Co-designed early product requirements, led \texttt{v1}$\rightarrow$\texttt{v3} frontend interactive prototype and full-page specification iteration (refining courseware upload paths, card information density, and slide-reader UX), conducted usability testing across real multi-disciplinary course decks, co-designed the 60$\times$90\,cm showcase poster, and executed Mom Test interviews and live usability trials for cohort $U1$--$U5$.
+
+\textbf{Ziyu Kuang (225040349):} Co-designed early product requirements, authored the initial \texttt{v1} multi-page product specification and first interactive HTML frontend prototype (establishing page decoupling, slide reader layout, and blind-mark review flow), led multi-round Web/tablet edge-case QA (identifying and verifying fixes for PDF upload, pager scaling, mark undo, and discard-refund flows), tested Ark API onboarding, and executed Mom Test interviews and live usability trials for cohort $U6$--$U10$.
+
+\section*{Generative-AI Use Statement}
+Generative AI tools materially assisted this project under human experimental control and verification:
+\begin{itemize}
+  \item \textbf{Application runtime models:} Volcengine Seed-ASR SAUC~2.0 (\texttt{volc.seedasr.sauc.duration}) for streaming speech recognition; Volcengine Ark \texttt{doubao-seed-2-1-lite-260915} for clause translation, 5-block slide reflow, contextual term explanation, and summaries; \texttt{Doubao-Seed-TTS-3.0} for demo video narration.
+  \item \textbf{Engineering, auditing, and drafting agents:} Coding assistants (Antigravity / Gemini / Claude) accelerated prototype iteration, test writing, figure layout, and LaTeX drafting. An independent reasoning model (GPT) acted as an adversarial red-team auditor on the v5 specification, identifying the 5 concurrency and billing flaws later converted into automated regression tests. Humans designed the research question, approved every pivot, verified all code with 38/38 tests and live API traces, conducted all 10 human interviews, and remain solely responsible for every claim.
+\end{itemize}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{Track~H One-Page Business Memo and Lean Canvas Evolution}
+\label{app:business}
+
+\textbf{Executive Thesis.} Sona turns a fragmented 4-app workflow (translator + PDF viewer + dictionary + note app) into one slide-grounded lecture timeline priced as a low-friction consumable (\textyen 5--\textyen 20, never expiring, 50\% early-bird anchor). The 300-point free tier lets every newcomer complete one full 90-minute lecture (270\,pts) plus 15 slide/photo translations before ever hitting a paywall.
+
+\textbf{The ``Wrapper / Moat'' Answer (one sentence).} If a foundation-model vendor ships generic live captions tomorrow, Sona retains defensibility through its \emph{embedded EMI course workflow}---combining pre-class slide-mirror reflow, hardware-clock blind marks tied to specific equations, a 0.93\,MB instant offline academic dictionary, and campus WeChat-group distribution built around shared course decks.
+
+\begin{table}[!ht]
+\centering
+\caption{Lean Canvas evolution from Week~1 (initial concept) to Week~4 (post-red-team deployed prototype).}
+\label{tab:canvas}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{p{2.3cm} X X}
+\toprule
+Canvas Block & Week 1 (Initial Assumption) & Week 4 (Evidence-Revised Prototype) \\
+\midrule
+Customer Segment & All English learners watching online videos & Non-CS EMI undergraduates/postgraduates in STEM \& business lectures \\
+Problem & ``English subtitles are too slow'' & Cognitive switching across speech, dense formula slides, lookup, and delayed review \\
+Onboarding & BYOK API key or 180-pt free trial & Managed API pool + 300-pt full-lecture grant (removes 59\,m\,20\,s cliff) \\
+Core Workflow & Single crowded screen + in-image bbox translation & Multi-page minimalist UI + 5-block slide-mirror reflow + $[-8,+2]$\,s blind mark \\
+Pricing \& Fee & Ad-hoc \textyen 9.9/\textyen 19.9 subscriptions & Pre-paid points (\textyen 5/\textyen 12/\textyen 20, 50\% off anchor) + future heavy-user monthly cap \\
+Channels & Public app stores & Campus course WeChat groups, poster QR demo, direct 4.84\,MB Android APK \\
+Key Risk & Prompt accuracy only & Accented/coined terms, large-deck reflow speed, creator KYC gate, mic preemption \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Go-to-Market \& Next 90 Days.} (1)~Close the payment KYC bottleneck by completing Afdian creator verification (or migrating to WeChat Pay merchant checkout) and introduce an optional \textyen 18--\textyen 25/month capped plan alongside pay-per-use points to capture heavy users like $U3$. (2)~Fix the top three $N{=}10$ trial critiques immediately: compile math formulas via KaTeX/pretty-math inside post-class summaries ($U2$), stream slide-by-slide background uploads with stricter block-order anchoring ($U1,U7,U9$), and add history sorting ($U5$). (3)~Add a lightweight post-ASR phonetic matcher against active-slide terms to resolve coined terms such as \emph{PagedAttention}.
+
+\clearpage
+\section{Reproducibility Prompts, Schemas, and Red-Team Fault-Drill Matrix}
+\label{app:repro}
+
+\textbf{Key runtime prompts (excerpts from \texttt{lecturelens/}).}
+\begin{itemize}
+  \item \textbf{Ark Clause MT (\texttt{providers.py}):} \emph{``Translate the live English university lecture fragment into natural concise Simplified Chinese. Output ONLY the Chinese translation with no explanation. Preferred course terms: \{k=\textgreater v; \dots\}.''} (\texttt{temperature=0.1}, \texttt{thinking.type="disabled"}, up to 18 glossary entries).
+  \item \textbf{5-Block Slide-Mirror Reflow (\texttt{slide\_parser.py}):} Enforces top-to-bottom slide order, no invented subheadings, LaTeX double-escaping, and JSON blocks typed \texttt{prose | formula | table | steps | callout} plus \texttt{hot\_words} and \texttt{glossary}.
+\end{itemize}
+
+\textbf{Red-team fault-drill matrix (\texttt{tests/test\_redteam\_acceptance.py}).} All five drills run offline in our 38-test suite:
+
+\begin{table}[!ht]
+\centering
+\caption{Five red-team acceptance drills converted into automated regression tests.}
+\label{tab:redteam}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{p{2.0cm} X X}
+\toprule
+Test Case & Scenario Tested & Verified Invariant \\
+\midrule
+Case 01 & 3\,pt start, 10\,s disconnect + mark, duplicate replay, double-stop, summary failure & Single history record; exact 25\,s billed (1.25\,pt); mark preserved; summary error never blocks export \\
+Case 02/05/06 & Playback-mode marks + batch delete active course + late async summary & Active recording rejected from delete; \texttt{deleted\_at} barrier stops ghost resurrection \\
+Case 03 & 3 concurrent translations of one untranslated page & Entitlement lock fires 1 model call and deducts exactly 1\,pt net \\
+Case 12 & 15\,pt fully held balance + photo tap; 16\,pt 301\,s rolling settlement & Held audio budget cannot fund photo OCR; exact 0.95\,pt remainder \\
+V64/V65 & Chinese-then-English switch + SAUC \texttt{definite} array & Zero cross-row translation bleed; no duplicate utterance splits \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{One-command reproducibility (no API key required for replay):}
+{\footnotesize
+\begin{verbatim}
+pip install -r requirements.txt
+python eval/run_ablation.py --replay data/benchmark/volc_sauc_clean_ablation.json
+python eval/run_ablation.py --replay data/benchmark/volc_sauc_noisy_ablation.json
+python eval/run_microbenchmarks.py
+python -m unittest discover -s tests -v
+\end{verbatim}}
+\textbf{Live API reproduction (requires \texttt{VOLC\_SPEECH\_API\_KEY} and \texttt{ARK\_API\_KEY} in \texttt{.env}):}
+{\footnotesize
+\begin{verbatim}
+python eval/run_ablation.py --provider volc_sauc --audio clean --seeds 2 --parallel-ab
+python eval/run_ablation.py --provider volc_sauc --audio noisy --seeds 2 --parallel-ab
+\end{verbatim}}
+
+\clearpage
+\section{Anonymized Mom Test Interview and Live Trial Log \texorpdfstring{($N{=}10$)}{(N=10)}}
+\label{app:interviews}
+
+All 10 interviews followed \emph{The Mom Test} \citep{fitzpatrick2013momtest}: interviewers first asked about concrete breakdowns and existing workarounds in the student's most recent difficult EMI lecture before sharing the live Sona web app for a 2-minute hands-on trial. No names, student IDs, or chat screenshots are stored. Cohort $U1$--$U5$ was interviewed by Siying Chen; cohort $U6$--$U10$ was interviewed by Ziyu Kuang.
+
+\begin{table}[!ht]
+\centering
+\caption{Anonymized individual Mom Test records and hands-on trial feedback ($U1$--$U10$). Sean Ellis choices: \textbf{A} = Very disappointed, \textbf{B} = Somewhat disappointed, \textbf{C} = Not disappointed if Sona stopped.}
+\label{tab:full_interviews}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\textwidth}{l p{1.65cm} X X c p{1.95cm}}
+\toprule
+ID & Level / Major & Past EMI Breakdown \& Old Tool Flaw & Sona Trial: Most Valued (+) / Critique ($-$) & Ellis & WTP Decision \\
+\midrule
+U1 & PhD Y3, Geography & Domain terms; asked GPT \& Youdao web (hit text length limits) & (+) Live speech translation; ($-$) large textbook upload slow, lost raw layout & B & No (uses free tools) \\
+\addlinespace[2pt]
+U2 & UG Y3, Engineering & Missed lecture while taking notes; pre-read PDF + re-watched recordings & (+) Mind-map overview; ($-$) raw uncompiled LaTeX strings in post-class summary & \textbf{A} & Yes (regular hard courses) \\
+\addlinespace[2pt]
+U3 & MS Y2, Comp.\ \& Info.\ Eng. & Notes lagged speech; Youdao inaccurate, Workgroup required instructor stream & (+) Accurate speech recognition; ($-$) noticeable trial response latency & \textbf{A} & No (prefers \textyen 18/mo flat) \\
+\addlinespace[2pt]
+U4 & MS Y2, Statistics & Fast seminar speech; Doubao missed many terms, lost notes unrecoverable & (+) One-tap confusion mark for review; ($-$) uploaded PPT quality uneven & \textbf{A} & Yes (finals PPT \& summary) \\
+\addlinespace[2pt]
+U5 & MS Y2, Robotics & Dense terms \& equation slides; pre-class PDF + Youdao (high delay) & (+) Courseware slide reflow; ($-$) history list lacks custom sorting & B & Yes (\textyen 20 finals pack) \\
+\midrule
+U6 & Finance & Rapid terms/formulas/cases, forgot unclear spots; Doubao wall-of-text unlinked to PDF & (+) Confusion mark linked with AI summary for targeted review; ($-$) none noted & B & Yes (\textyen 3 starter trial) \\
+\addlinespace[2pt]
+U7 & Computer Science & Lost derivation while copying math; iFlytek garbled math (\emph{``comfort recording''}) & (+) Slide-mirror reflow aligned with formulas \& terms; ($-$) occasional eq./figure shift & \textbf{A} & Yes (\textyen 3 trial $\rightarrow$ \textyen 10 finals) \\
+\addlinespace[2pt]
+U8 & Accounting & Heavy accent + terms broke note flow; Doubao failed on accent, PDF lookup slow & (+) Live bilingual captions + instant tap word lookup; ($-$) accent errors \& generic senses & B & Yes (\textyen 3 starter trial) \\
+\addlinespace[2pt]
+U9 & Statistics & Split focus between translator, PPT \& word lookup; audio unlinked to slides in review & (+) Unified timeline inserting slides into live speech; ($-$) occasional reflow shift \& accent error & \textbf{A} & Yes (\textyen 3 trial $\rightarrow$ \textyen 10 finals) \\
+\addlinespace[2pt]
+U10 & Statistics & Fast speech \& unfamiliar vocabulary; relied on brute-force listening + post-review & (+) Live EN/ZH captions, fast word lookup \& summary; ($-$) upload layout slightly messy & \textbf{A} & Yes (willing to pay) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

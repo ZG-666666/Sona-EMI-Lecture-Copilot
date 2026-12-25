@@ -1,0 +1,324 @@
+{
+  "provider": "mock",
+  "audio": "clean",
+  "audio_seconds": 118.62,
+  "variants": {
+    "A": {
+      "label": "Variant A (No Slide Baseline)",
+      "metrics": {
+        "total_terms": 12,
+        "en_hits": 7,
+        "zh_hits": 0,
+        "bilingual_hits": 0,
+        "en_accuracy": 0.5833,
+        "zh_accuracy": 0.0,
+        "bilingual_accuracy": 0.0,
+        "median_bilingual_latency_sec": null,
+        "p90_bilingual_latency_sec": null,
+        "median_zh_final_latency_sec": null,
+        "per_term": [
+          {
+            "id": "term_01",
+            "english": "Multi-Head Attention",
+            "en_hit": false,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": null,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_02",
+            "english": "Rotary Position Embedding",
+            "en_hit": false,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": null,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_03",
+            "english": "Scaling Laws",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_04",
+            "english": "Reward Hacking",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_05",
+            "english": "KL Divergence Penalty",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_06",
+            "english": "Direct Preference Optimization",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_07",
+            "english": "Group Relative Policy Optimization",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_08",
+            "english": "FlashAttention",
+            "en_hit": false,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": null,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_09",
+            "english": "Key Value Cache",
+            "en_hit": false,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": null,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_10",
+            "english": "PagedAttention",
+            "en_hit": false,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": null,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_11",
+            "english": "Speculative Decoding",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_12",
+            "english": "Low-Rank Adaptation",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          }
+        ]
+      },
+      "usage": {
+        "provider": "mock",
+        "billing": {
+          "duration_msec": 118625,
+          "note": "mock 演示不消耗真实计费"
+        },
+        "estimated_cost_cny": 0.0
+      },
+      "trace_file": "data\\benchmark\\traces\\mock_clean_A.json"
+    },
+    "B": {
+      "label": "Variant B (+Slide Corpus)",
+      "metrics": {
+        "total_terms": 12,
+        "en_hits": 12,
+        "zh_hits": 12,
+        "bilingual_hits": 12,
+        "en_accuracy": 1.0,
+        "zh_accuracy": 1.0,
+        "bilingual_accuracy": 1.0,
+        "median_bilingual_latency_sec": 0.465,
+        "p90_bilingual_latency_sec": 0.58,
+        "median_zh_final_latency_sec": 0.58,
+        "per_term": [
+          {
+            "id": "term_01",
+            "english": "Multi-Head Attention",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.35,
+            "bilingual_latency_sec": 0.35,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_02",
+            "english": "Rotary Position Embedding",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.35,
+            "bilingual_latency_sec": 0.35,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_03",
+            "english": "Scaling Laws",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.58,
+            "bilingual_latency_sec": 0.58,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_04",
+            "english": "Reward Hacking",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.58,
+            "bilingual_latency_sec": 0.58,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_05",
+            "english": "KL Divergence Penalty",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.35,
+            "bilingual_latency_sec": 0.35,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_06",
+            "english": "Direct Preference Optimization",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.35,
+            "bilingual_latency_sec": 0.35,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_07",
+            "english": "Group Relative Policy Optimization",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.35,
+            "bilingual_latency_sec": 0.35,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_08",
+            "english": "FlashAttention",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.58,
+            "bilingual_latency_sec": 0.58,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_09",
+            "english": "Key Value Cache",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.58,
+            "bilingual_latency_sec": 0.58,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_10",
+            "english": "PagedAttention",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.58,
+            "bilingual_latency_sec": 0.58,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_11",
+            "english": "Speculative Decoding",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.35,
+            "bilingual_latency_sec": 0.35,
+            "zh_final_latency_sec": 0.58
+          },
+          {
+            "id": "term_12",
+            "english": "Low-Rank Adaptation",
+            "en_hit": true,
+            "zh_hit": true,
+            "bilingual_hit": true,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": 0.58,
+            "bilingual_latency_sec": 0.58,
+            "zh_final_latency_sec": 0.58
+          }
+        ]
+      },
+      "usage": {
+        "provider": "mock",
+        "billing": {
+          "duration_msec": 118625,
+          "note": "mock 演示不消耗真实计费"
+        },
+        "estimated_cost_cny": 0.0
+      },
+      "trace_file": "data\\benchmark\\traces\\mock_clean_B.json"
+    }
+  },
+  "latex_table": "\\begin{table}[t]\n\\centering\n\\small\n\\begin{tabular}{lcccc}\n\\toprule\nCondition & EN Term Acc. & ZH Term Acc. & Bilingual Hit & Median Lat. (s) \\\\\n\\midrule\nVariant A (No Slide Baseline) & 58.3\\% & 0.0\\% & 0/12 & -- \\\\\nVariant B (+Slide Corpus) & 100.0\\% & 100.0\\% & 12/12 & +0.47 \\\\\n\\bottomrule\n\\end{tabular}\n\\caption{Controlled ablation on CSC5051 lecture terminology: baseline (Variant A) vs.\\ slide-grounded corpus injection (Variant B).}\n\\label{tab:ablation}\n\\end{table}"
+}

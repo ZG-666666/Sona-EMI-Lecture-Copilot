@@ -1,0 +1,60 @@
+[
+  {
+    "start": 0.5,
+    "end": 3.47,
+    "english": "hidden Markov model",
+    "chinese": [
+      "隐马尔可夫模型",
+      "隐含马尔可夫模型",
+      "隐藏马尔可夫模型"
+    ]
+  },
+  {
+    "start": 6.47,
+    "end": 9.14,
+    "english": "beam search",
+    "chinese": [
+      "束搜索",
+      "集束搜索",
+      "波束搜索",
+      "束式搜索"
+    ]
+  },
+  {
+    "start": 12.14,
+    "end": 15.19,
+    "english": "cross entropy",
+    "chinese": [
+      "交叉熵"
+    ]
+  },
+  {
+    "start": 18.19,
+    "end": 20.97,
+    "english": "gradient clipping",
+    "chinese": [
+      "梯度裁剪",
+      "梯度剪裁",
+      "梯度截断"
+    ]
+  },
+  {
+    "start": 23.97,
+    "end": 26.8,
+    "english": "data augmentation",
+    "chinese": [
+      "数据增强",
+      "数据增广",
+      "数据扩增"
+    ]
+  },
+  {
+    "start": 29.8,
+    "end": 33.08,
+    "english": "perplexity",
+    "chinese": [
+      "困惑度",
+      "困惑值"
+    ]
+  }
+]

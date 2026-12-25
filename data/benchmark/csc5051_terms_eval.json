@@ -1,0 +1,166 @@
+[
+  {
+    "id": "term_01",
+    "slide_id": "lec04_s01",
+    "start": 0.5,
+    "end": 8.565,
+    "sentence": "To attend to information from different representation subspaces at the same time, the Transformer uses Multi-Head Attention.",
+    "english": "Multi-Head Attention",
+    "chinese": [
+      "多头注意力"
+    ],
+    "mock_baseline_en": "multi hat attention",
+    "mock_baseline_zh": "多帽注意"
+  },
+  {
+    "id": "term_02",
+    "slide_id": "lec04_s02",
+    "start": 10.765,
+    "end": 16.86,
+    "sentence": "Modern open language models replace absolute positional encodings with Rotary Position Embedding.",
+    "english": "Rotary Position Embedding",
+    "chinese": [
+      "旋转位置编码"
+    ],
+    "mock_baseline_en": "rope tree position embedding",
+    "mock_baseline_zh": "绳树位置嵌入"
+  },
+  {
+    "id": "term_03",
+    "slide_id": "lec04_s03",
+    "start": 19.06,
+    "end": 25.475,
+    "sentence": "Before training a flagship model, researchers predict its validation loss using Scaling Laws.",
+    "english": "Scaling Laws",
+    "chinese": [
+      "缩放定律",
+      "尺度定律"
+    ],
+    "mock_baseline_en": "scaling laws",
+    "mock_baseline_zh": "攀爬法律"
+  },
+  {
+    "id": "term_04",
+    "slide_id": "lec06_s01",
+    "start": 27.675,
+    "end": 34.87,
+    "sentence": "When a policy exploits loopholes in the proxy score without improving helpfulness, we call it Reward Hacking.",
+    "english": "Reward Hacking",
+    "chinese": [
+      "奖励黑客",
+      "奖励作弊",
+      "奖励篡改"
+    ],
+    "mock_baseline_en": "reward hacking",
+    "mock_baseline_zh": "报酬砍杀"
+  },
+  {
+    "id": "term_05",
+    "slide_id": "lec06_s01",
+    "start": 37.07,
+    "end": 44.24,
+    "sentence": "To prevent the updated policy from drifting too far from the reference model, we add a KL Divergence Penalty.",
+    "english": "KL Divergence Penalty",
+    "chinese": [
+      "KL散度惩罚",
+      "KL 散度惩罚"
+    ],
+    "mock_baseline_en": "k l divergence penalty",
+    "mock_baseline_zh": "KL分歧罚款"
+  },
+  {
+    "id": "term_06",
+    "slide_id": "lec06_s02",
+    "start": 46.44,
+    "end": 54.03,
+    "sentence": "Instead of fitting a separate reward model first, we can optimize human preferences with Direct Preference Optimization.",
+    "english": "Direct Preference Optimization",
+    "chinese": [
+      "直接偏好优化"
+    ],
+    "mock_baseline_en": "direct preference optimization",
+    "mock_baseline_zh": "直接喜好最佳化"
+  },
+  {
+    "id": "term_07",
+    "slide_id": "lec06_s03",
+    "start": 56.23,
+    "end": 64.705,
+    "sentence": "DeepSeek drops the critic network by estimating relative advantages inside each rollout batch using Group Relative Policy Optimization.",
+    "english": "Group Relative Policy Optimization",
+    "chinese": [
+      "组相对策略优化"
+    ],
+    "mock_baseline_en": "group relative policy optimization",
+    "mock_baseline_zh": "团体关系政策优化"
+  },
+  {
+    "id": "term_08",
+    "slide_id": "lec11_s01",
+    "start": 66.905,
+    "end": 74.98,
+    "sentence": "By keeping intermediate attention blocks inside fast SRAM via tiling, GPUs accelerate training with FlashAttention.",
+    "english": "FlashAttention",
+    "chinese": [
+      "FlashAttention",
+      "闪存注意力"
+    ],
+    "mock_baseline_en": "flesh attention",
+    "mock_baseline_zh": "肉体注意"
+  },
+  {
+    "id": "term_09",
+    "slide_id": "lec11_s02",
+    "start": 77.18,
+    "end": 85.04,
+    "sentence": "During long autoregressive generation, storing past attention states avoids recomputation through a Key Value Cache.",
+    "english": "Key Value Cache",
+    "chinese": [
+      "键值缓存",
+      "KV缓存"
+    ],
+    "mock_baseline_en": "key value cash",
+    "mock_baseline_zh": "关键价值现金"
+  },
+  {
+    "id": "term_10",
+    "slide_id": "lec11_s02",
+    "start": 87.24,
+    "end": 95.605,
+    "sentence": "Inspired by virtual memory pages in operating systems, vLLM eliminates memory fragmentation using PagedAttention.",
+    "english": "PagedAttention",
+    "chinese": [
+      "分页注意力"
+    ],
+    "mock_baseline_en": "page attention",
+    "mock_baseline_zh": "页面注意"
+  },
+  {
+    "id": "term_11",
+    "slide_id": "lec11_s03",
+    "start": 97.805,
+    "end": 106.05,
+    "sentence": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for Speculative Decoding.",
+    "english": "Speculative Decoding",
+    "chinese": [
+      "投机解码",
+      "推测解码"
+    ],
+    "mock_baseline_en": "speculative decoding",
+    "mock_baseline_zh": "猜测破译"
+  },
+  {
+    "id": "term_12",
+    "slide_id": "lec11_s04",
+    "start": 108.25,
+    "end": 116.425,
+    "sentence": "When GPU memory is tight, we freeze the pretrained weights and fine tune small rank matrices via Low-Rank Adaptation.",
+    "english": "Low-Rank Adaptation",
+    "chinese": [
+      "低秩自适应",
+      "低秩适配"
+    ],
+    "mock_baseline_en": "low rank adaptation",
+    "mock_baseline_zh": "低排名适应"
+  }
+]

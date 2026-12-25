@@ -1,0 +1,192 @@
+{
+  "provider": "mock",
+  "audio": "sample36",
+  "audio_seconds": 36.08,
+  "variants": {
+    "A": {
+      "label": "Variant A (No Slide Baseline)",
+      "metrics": {
+        "total_terms": 6,
+        "en_hits": 6,
+        "zh_hits": 0,
+        "bilingual_hits": 0,
+        "en_accuracy": 1.0,
+        "zh_accuracy": 0.0,
+        "bilingual_accuracy": 0.0,
+        "median_bilingual_latency_sec": null,
+        "p90_bilingual_latency_sec": null,
+        "median_zh_final_latency_sec": null,
+        "per_term": [
+          {
+            "id": "term_01",
+            "english": "hidden Markov model",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_02",
+            "english": "beam search",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_03",
+            "english": "cross entropy",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_04",
+            "english": "gradient clipping",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_05",
+            "english": "data augmentation",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_06",
+            "english": "perplexity",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          }
+        ]
+      },
+      "usage": {
+        "provider": "mock",
+        "billing": {
+          "duration_msec": 36080,
+          "note": "mock 演示不消耗真实计费"
+        },
+        "estimated_cost_cny": 0.0
+      },
+      "trace_file": "data\\benchmark\\traces\\mock_sample36_A.json"
+    },
+    "B": {
+      "label": "Variant B (+Slide Corpus)",
+      "metrics": {
+        "total_terms": 6,
+        "en_hits": 6,
+        "zh_hits": 0,
+        "bilingual_hits": 0,
+        "en_accuracy": 1.0,
+        "zh_accuracy": 0.0,
+        "bilingual_accuracy": 0.0,
+        "median_bilingual_latency_sec": null,
+        "p90_bilingual_latency_sec": null,
+        "median_zh_final_latency_sec": null,
+        "per_term": [
+          {
+            "id": "term_01",
+            "english": "hidden Markov model",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_02",
+            "english": "beam search",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_03",
+            "english": "cross entropy",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_04",
+            "english": "gradient clipping",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_05",
+            "english": "data augmentation",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          },
+          {
+            "id": "term_06",
+            "english": "perplexity",
+            "en_hit": true,
+            "zh_hit": false,
+            "bilingual_hit": false,
+            "en_latency_sec": 0.22,
+            "zh_latency_sec": null,
+            "bilingual_latency_sec": null,
+            "zh_final_latency_sec": null
+          }
+        ]
+      },
+      "usage": {
+        "provider": "mock",
+        "billing": {
+          "duration_msec": 36080,
+          "note": "mock 演示不消耗真实计费"
+        },
+        "estimated_cost_cny": 0.0
+      },
+      "trace_file": "data\\benchmark\\traces\\mock_sample36_B.json"
+    }
+  },
+  "latex_table": "\\begin{table}[t]\n\\centering\n\\small\n\\begin{tabular}{lcccc}\n\\toprule\nCondition & EN Term Acc. & ZH Term Acc. & Bilingual Hit & Median Lat. (s) \\\\\n\\midrule\nVariant A (No Slide Baseline) & 100.0\\% & 0.0\\% & 0/6 & -- \\\\\nVariant B (+Slide Corpus) & 100.0\\% & 0.0\\% & 0/6 & -- \\\\\n\\bottomrule\n\\end{tabular}\n\\caption{Controlled ablation on CSC5051 lecture terminology: baseline (Variant A) vs.\\ slide-grounded corpus injection (Variant B).}\n\\label{tab:ablation}\n\\end{table}"
+}

@@ -1,0 +1,182 @@
+{
+  "dictionary": {
+    "bundle": {
+      "exists": true,
+      "gzip_bytes": 975493,
+      "gzip_mb": 0.93,
+      "headwords": 26950,
+      "lemmas": 25015
+    },
+    "ecdict_available": false,
+    "ecdict_db_mb": 0.0,
+    "ecdict_words": null,
+    "total_queries": 1000,
+    "unique_queries": 60,
+    "mean_ms": 0.0037,
+    "median_ms": 0.0034,
+    "p99_ms": 0.0095,
+    "mode_counts": {
+      "offline_dictionary": 233,
+      "offline_fallback": 767
+    }
+  },
+  "doc_parser": {
+    "doc_type": "pptx",
+    "slides": 5,
+    "fixture_bytes": 2508,
+    "iterations": 50,
+    "mean_ms": 1.158,
+    "median_ms": 1.008,
+    "p99_ms": 7.129
+  },
+  "blind_mark_recall": {
+    "available": true,
+    "trace_file": "data/benchmark/traces/volc_sauc_clean_B_seed1.json",
+    "reconstructed_segments": 12,
+    "total_markers": 12,
+    "curve": [
+      {
+        "delay_sec": -1.0,
+        "naive_tail_hits": 0,
+        "naive_tail_recall": 0.0,
+        "primary_anchor_hits": 9,
+        "primary_anchor_recall": 0.75,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 0.5,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 9,
+        "primary_anchor_recall": 0.75,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 1.0,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 9,
+        "primary_anchor_recall": 0.75,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 2.0,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 9,
+        "primary_anchor_recall": 0.75,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 3.0,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 1,
+        "primary_anchor_recall": 0.0833,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 4.0,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 1,
+        "primary_anchor_recall": 0.0833,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 5.0,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 1,
+        "primary_anchor_recall": 0.0833,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      },
+      {
+        "delay_sec": 6.0,
+        "naive_tail_hits": 9,
+        "naive_tail_recall": 0.75,
+        "primary_anchor_hits": 1,
+        "primary_anchor_recall": 0.0833,
+        "audio_clock_hits": 9,
+        "audio_clock_recall": 0.75,
+        "total": 12
+      }
+    ]
+  },
+  "unit_economics": {
+    "signup_free_points": 300,
+    "points_per_hour": 180.0,
+    "sauc_cny_per_hour": 1.0,
+    "ark_mt_summary_cny_per_hour_est": 0.14,
+    "total_variable_cogs_per_hour_cny": 1.14,
+    "afdian_fee_rate": 0.06,
+    "cloud_monthly_fixed_cny": 30.0,
+    "skus": [
+      {
+        "sku_id": "tier_5",
+        "price_cny": 5.0,
+        "original_price_cny": 10.0,
+        "points": 500,
+        "hours_covered": 2.78,
+        "gross_cny_per_hour": 1.8,
+        "net_cny_per_hour_after_6pct": 1.69,
+        "cogs_cny_per_hour": 1.14,
+        "gross_margin_pct": 32.6
+      },
+      {
+        "sku_id": "tier_12",
+        "price_cny": 12.0,
+        "original_price_cny": 24.0,
+        "points": 1300,
+        "hours_covered": 7.22,
+        "gross_cny_per_hour": 1.66,
+        "net_cny_per_hour_after_6pct": 1.56,
+        "cogs_cny_per_hour": 1.14,
+        "gross_margin_pct": 27.0
+      },
+      {
+        "sku_id": "tier_20",
+        "price_cny": 20.0,
+        "original_price_cny": 40.0,
+        "points": 2200,
+        "hours_covered": 12.22,
+        "gross_cny_per_hour": 1.64,
+        "net_cny_per_hour_after_6pct": 1.54,
+        "cogs_cny_per_hour": 1.14,
+        "gross_margin_pct": 25.9
+      }
+    ],
+    "hosting_amortization": [
+      {
+        "mau": 10,
+        "fixed_cloud_per_user_cny": 3.0
+      },
+      {
+        "mau": 30,
+        "fixed_cloud_per_user_cny": 1.0
+      },
+      {
+        "mau": 100,
+        "fixed_cloud_per_user_cny": 0.3
+      },
+      {
+        "mau": 500,
+        "fixed_cloud_per_user_cny": 0.06
+      }
+    ]
+  }
+}

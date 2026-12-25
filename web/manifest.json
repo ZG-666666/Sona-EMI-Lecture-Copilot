@@ -1,0 +1,17 @@
+{
+  "name": "Sona",
+  "short_name": "Sona",
+  "description": "实时双语课堂与课件精读",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F4F8",
+  "theme_color": "#F4F8FF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect x='2' y='2' width='188' height='188' rx='46' fill='%23FFFFFF' stroke='%23E2E6EE' stroke-width='4'/%3E%3Ccircle cx='63' cy='96' r='20' fill='%232E3440'/%3E%3Cpath d='M93 66a42 42 0 0 1 0 60' fill='none' stroke='%232E3440' stroke-width='16' stroke-linecap='round'/%3E%3Cpath d='M119 45a72 72 0 0 1 0 102' fill='none' stroke='%232E3440' stroke-opacity='0.45' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

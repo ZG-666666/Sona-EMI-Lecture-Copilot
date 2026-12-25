@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720">
+  <rect width="960" height="720" fill="#1C2023"/>
+  <rect x="0" y="590" width="960" height="130" fill="#14171A"/>
+  <ellipse cx="190" cy="675" rx="78" ry="52" fill="#0D0F11"/>
+  <circle cx="190" cy="600" r="34" fill="#0D0F11"/>
+  <ellipse cx="770" cy="680" rx="85" ry="55" fill="#0D0F11"/>
+  <circle cx="770" cy="606" r="35" fill="#0D0F11"/>
+  <polygon points="150,110 835,88 860,520 125,492" fill="#FAFBFA"/>
+  <g transform="translate(152,112) skewY(-1.8) scale(0.71)">
+    <rect width="960" height="106" fill="#0F3D32"/>
+    <text x="48" y="42" font-size="18" fill="#CFE3DC" font-weight="600" font-family="Segoe UI, Arial, sans-serif">
+      LIVE CLASSROOM CAPTURE · DATA MINING
+    </text>
+    <text x="48" y="84" font-size="34" fill="#FFFFFF" font-weight="700" font-family="Segoe UI, Arial, sans-serif">
+      PCA: Dimensionality Reduction
+    </text>
+    <text x="52" y="185" font-size="25" fill="#181C19" font-family="Segoe UI, Arial, sans-serif">
+      • Project high-dimensional X onto top-k eigenvectors
+    </text>
+    <text x="52" y="245" font-size="25" fill="#181C19" font-family="Segoe UI, Arial, sans-serif">
+      • Maximize explained variance along orthogonal axes
+    </text>
+    <text x="52" y="305" font-size="25" fill="#181C19" font-family="Segoe UI, Arial, sans-serif">
+      • Covariance matrix:  Σ = (1/n) Xᵀ X
+    </text>
+    <rect x="52" y="355" width="840" height="60" rx="10" fill="#E6F2EE"/>
+    <text x="76" y="394" font-size="24" font-weight="700" fill="#0F3D32" font-family="Consolas, monospace">
+      SVD:  X = U · S · Vᵀ   →   Z = X · V_k
+    </text>
+  </g>
+</svg>

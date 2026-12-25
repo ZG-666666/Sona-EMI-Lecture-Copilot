@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect width="960" height="106" fill="#5C2D16"/>
+  <text x="56" y="42" font-size="15" fill="#CFE3DC" font-weight="600" font-family="Segoe UI, Arial, sans-serif">
+    MDS5110 / DATA MINING · FALL 2026 · SLIDE 3 / 4
+  </text>
+  <text x="56" y="84" font-size="31" fill="#FFFFFF" font-weight="700" font-family="Segoe UI, Arial, sans-serif">
+    3. K-Means Clustering &amp; Elbow Method
+  </text>
+  <circle cx="62" cy="178" r="5" fill="#5C2D16"/><text x="82" y="185" font-size="21" fill="#1F2421" font-family="Segoe UI, Arial, sans-serif">Objective: minimize Within-Cluster Sum of Squares (WCSS) across K partitions.</text><circle cx="62" cy="234" r="5" fill="#5C2D16"/><text x="82" y="241" font-size="21" fill="#1F2421" font-family="Segoe UI, Arial, sans-serif">Alternates two steps: assign each point to nearest centroid, then recompute centroids.</text><circle cx="62" cy="290" r="5" fill="#5C2D16"/><text x="82" y="297" font-size="21" fill="#1F2421" font-family="Segoe UI, Arial, sans-serif">K-Means++ spreads initial centroids apart to avoid poor local optima.</text><circle cx="62" cy="346" r="5" fill="#5C2D16"/><text x="82" y="353" font-size="21" fill="#1F2421" font-family="Segoe UI, Arial, sans-serif">Elbow Method plots WCSS vs K to pick K where marginal gain sharply flattens.</text>
+  <rect x="56" y="394" width="848" height="46" rx="10" fill="#FBF0E9"/>
+  <text x="76" y="423" font-size="18" font-weight="700" fill="#5C2D16" font-family="Consolas, monospace">
+    WCSS = Σ_{k=1..K} Σ_{x ∈ C_k} || x - μ_k ||²
+  </text>
+  <rect x="56" y="458" width="105" height="34" rx="17" fill="#FBF0E9" stroke="#5C2D16" stroke-opacity="0.25"/><text x="108.5" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#5C2D16" font-family="Segoe UI, Arial, sans-serif">K-Means</text><rect x="173" y="458" width="127" height="34" rx="17" fill="#FBF0E9" stroke="#5C2D16" stroke-opacity="0.25"/><text x="236.5" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#5C2D16" font-family="Segoe UI, Arial, sans-serif">K-Means++</text><rect x="312" y="458" width="116" height="34" rx="17" fill="#FBF0E9" stroke="#5C2D16" stroke-opacity="0.25"/><text x="370.0" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#5C2D16" font-family="Segoe UI, Arial, sans-serif">centroid</text><rect x="440" y="458" width="92" height="34" rx="17" fill="#FBF0E9" stroke="#5C2D16" stroke-opacity="0.25"/><text x="486.0" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#5C2D16" font-family="Segoe UI, Arial, sans-serif">WCSS</text><rect x="544" y="458" width="160" height="34" rx="17" fill="#FBF0E9" stroke="#5C2D16" stroke-opacity="0.25"/><text x="624.0" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#5C2D16" font-family="Segoe UI, Arial, sans-serif">Elbow Method</text>
+  <text x="904" y="520" text-anchor="end" font-size="13" fill="#8C938E" font-family="Segoe UI, Arial, sans-serif">
+    CUHK-Shenzhen · School of Data Science
+  </text>
+</svg>

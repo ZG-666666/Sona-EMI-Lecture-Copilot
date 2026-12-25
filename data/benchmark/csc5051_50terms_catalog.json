@@ -1,0 +1,580 @@
+[
+  {
+    "index": 1,
+    "english": "Transformer",
+    "slide_id": "lec04_s01",
+    "chinese_gold": [
+      "Transformer",
+      "变换器"
+    ],
+    "common_baseline_error": "直译为变压器",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 2,
+    "english": "Scaled Dot-Product Attention",
+    "slide_id": "lec04_s01",
+    "chinese_gold": [
+      "缩放点积注意力"
+    ],
+    "common_baseline_error": "漏译“缩放”或拆碎",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 3,
+    "english": "Multi-Head Attention",
+    "slide_id": "lec04_s01",
+    "chinese_gold": [
+      "多头注意力"
+    ],
+    "common_baseline_error": "误识为 multi-hat 译成多帽",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 4,
+    "english": "Query Key Value",
+    "slide_id": "lec04_s01",
+    "chinese_gold": [
+      "查询键和值",
+      "QKV"
+    ],
+    "common_baseline_error": "直译为询问钥匙价值",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 5,
+    "english": "Layer Normalization",
+    "slide_id": "lec04_s01",
+    "chinese_gold": [
+      "层归一化",
+      "层标准化"
+    ],
+    "common_baseline_error": "译成层次正常化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 6,
+    "english": "Residual Connection",
+    "slide_id": "lec04_s01",
+    "chinese_gold": [
+      "残差连接"
+    ],
+    "common_baseline_error": "译成剩余连接",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 7,
+    "english": "Self-Attention",
+    "slide_id": "lec04_s02",
+    "chinese_gold": [
+      "自注意力"
+    ],
+    "common_baseline_error": "一般能命中",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 8,
+    "english": "Rotary Position Embedding",
+    "slide_id": "lec04_s02",
+    "chinese_gold": [
+      "旋转位置编码",
+      "RoPE"
+    ],
+    "common_baseline_error": "误识为 rope 译成绳子位置嵌入",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 9,
+    "english": "Context Window",
+    "slide_id": "lec04_s02",
+    "chinese_gold": [
+      "上下文窗口"
+    ],
+    "common_baseline_error": "译成语境窗户",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 10,
+    "english": "Length Extrapolation",
+    "slide_id": "lec04_s02",
+    "chinese_gold": [
+      "长度外推"
+    ],
+    "common_baseline_error": "译成长度推断",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 11,
+    "english": "Autoregressive",
+    "slide_id": "lec04_s03",
+    "chinese_gold": [
+      "自回归"
+    ],
+    "common_baseline_error": "误识为 auto aggressive",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 12,
+    "english": "Perplexity",
+    "slide_id": "lec04_s03",
+    "chinese_gold": [
+      "困惑度"
+    ],
+    "common_baseline_error": "误译为复杂性",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 13,
+    "english": "Tokenization",
+    "slide_id": "lec04_s03",
+    "chinese_gold": [
+      "分词",
+      "词元化"
+    ],
+    "common_baseline_error": "直译为代币化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 14,
+    "english": "Byte Pair Encoding",
+    "slide_id": "lec04_s03",
+    "chinese_gold": [
+      "字节对编码",
+      "BPE"
+    ],
+    "common_baseline_error": "音译或错译",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 15,
+    "english": "Scaling Laws",
+    "slide_id": "lec04_s03",
+    "chinese_gold": [
+      "缩放定律",
+      "尺度定律"
+    ],
+    "common_baseline_error": "误译为攀爬法则或比例法律",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 16,
+    "english": "Emergent Abilities",
+    "slide_id": "lec04_s03",
+    "chinese_gold": [
+      "涌现能力"
+    ],
+    "common_baseline_error": "误译为紧急能力",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 17,
+    "english": "Supervised Fine-Tuning",
+    "slide_id": "lec06_s01",
+    "chinese_gold": [
+      "监督微调",
+      "有监督微调"
+    ],
+    "common_baseline_error": "译成监管精细调整",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 18,
+    "english": "Reward Model",
+    "slide_id": "lec06_s01",
+    "chinese_gold": [
+      "奖励模型"
+    ],
+    "common_baseline_error": "译成报酬模式",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 19,
+    "english": "Reward Hacking",
+    "slide_id": "lec06_s01",
+    "chinese_gold": [
+      "奖励黑客",
+      "奖励作弊",
+      "奖励篡改"
+    ],
+    "common_baseline_error": "直译为报酬砍杀",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 20,
+    "english": "Proximal Policy Optimization",
+    "slide_id": "lec06_s01",
+    "chinese_gold": [
+      "近端策略优化",
+      "PPO"
+    ],
+    "common_baseline_error": "误译为近距离政策最佳化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 21,
+    "english": "KL Divergence Penalty",
+    "slide_id": "lec06_s01",
+    "chinese_gold": [
+      "KL散度惩罚"
+    ],
+    "common_baseline_error": "漏译散度或 KL 听写错误",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 22,
+    "english": "Reference Policy",
+    "slide_id": "lec06_s02",
+    "chinese_gold": [
+      "参考策略"
+    ],
+    "common_baseline_error": "译成参照政策",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 23,
+    "english": "RLHF",
+    "slide_id": "lec06_s02",
+    "chinese_gold": [
+      "基于人类反馈的强化学习"
+    ],
+    "common_baseline_error": "缩写未展开或识别成字母乱码",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 24,
+    "english": "Direct Preference Optimization",
+    "slide_id": "lec06_s02",
+    "chinese_gold": [
+      "直接偏好优化",
+      "DPO"
+    ],
+    "common_baseline_error": "译成直接喜好最佳化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 25,
+    "english": "Preference Pairs",
+    "slide_id": "lec06_s02",
+    "chinese_gold": [
+      "偏好对",
+      "偏好样本对"
+    ],
+    "common_baseline_error": "译成喜欢的一双",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 26,
+    "english": "Alignment",
+    "slide_id": "lec06_s02",
+    "chinese_gold": [
+      "对齐"
+    ],
+    "common_baseline_error": "译成排列/校准",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 27,
+    "english": "Group Relative Policy Optimization",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "组相对策略优化",
+      "GRPO"
+    ],
+    "common_baseline_error": "译成团体关系政策优化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 28,
+    "english": "Advantage Estimation",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "优势估计"
+    ],
+    "common_baseline_error": "译成优点评估",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 29,
+    "english": "Critic Network",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "评论家网络",
+      "价值网络"
+    ],
+    "common_baseline_error": "译成批评者网",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 30,
+    "english": "Chain of Thought",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "思维链",
+      "CoT"
+    ],
+    "common_baseline_error": "直译为思考链条",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 31,
+    "english": "Verifiable Reward",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "可验证奖励"
+    ],
+    "common_baseline_error": "译成能核实的报酬",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 32,
+    "english": "Policy Gradient",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "策略梯度"
+    ],
+    "common_baseline_error": "译成政策斜率",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 33,
+    "english": "Process Reward",
+    "slide_id": "lec06_s03",
+    "chinese_gold": [
+      "过程奖励"
+    ],
+    "common_baseline_error": "译成程序报酬",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 34,
+    "english": "FlashAttention",
+    "slide_id": "lec11_s01",
+    "chinese_gold": [
+      "FlashAttention",
+      "闪存注意力"
+    ],
+    "common_baseline_error": "听写为 flesh attention",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 35,
+    "english": "Kernel Fusion",
+    "slide_id": "lec11_s01",
+    "chinese_gold": [
+      "算子融合",
+      "内核融合"
+    ],
+    "common_baseline_error": "直译为核心融化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 36,
+    "english": "Tiling",
+    "slide_id": "lec11_s01",
+    "chinese_gold": [
+      "分块",
+      "分块计算"
+    ],
+    "common_baseline_error": "直译为铺瓷砖",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 37,
+    "english": "Online Softmax",
+    "slide_id": "lec11_s01",
+    "chinese_gold": [
+      "在线 Softmax"
+    ],
+    "common_baseline_error": "softmax 被吞音",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 38,
+    "english": "Memory Bandwidth",
+    "slide_id": "lec11_s01",
+    "chinese_gold": [
+      "内存带宽",
+      "显存带宽"
+    ],
+    "common_baseline_error": "译成记忆频宽",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 39,
+    "english": "Key Value Cache",
+    "slide_id": "lec11_s02",
+    "chinese_gold": [
+      "键值缓存",
+      "KV缓存"
+    ],
+    "common_baseline_error": "直译为关键价值隐藏处",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 40,
+    "english": "PagedAttention",
+    "slide_id": "lec11_s02",
+    "chinese_gold": [
+      "分页注意力"
+    ],
+    "common_baseline_error": "听写为 page attention 译成页面注意",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 41,
+    "english": "Memory Fragmentation",
+    "slide_id": "lec11_s02",
+    "chinese_gold": [
+      "内存碎片",
+      "显存碎片"
+    ],
+    "common_baseline_error": "译成记忆破碎",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 42,
+    "english": "Continuous Batching",
+    "slide_id": "lec11_s02",
+    "chinese_gold": [
+      "连续批处理"
+    ],
+    "common_baseline_error": "译成持续成批",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 43,
+    "english": "Speculative Decoding",
+    "slide_id": "lec11_s03",
+    "chinese_gold": [
+      "投机解码",
+      "推测解码"
+    ],
+    "common_baseline_error": "直译为猜测破译",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 44,
+    "english": "Draft Model",
+    "slide_id": "lec11_s03",
+    "chinese_gold": [
+      "草稿模型"
+    ],
+    "common_baseline_error": "译成草案模特或征兵模型",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 45,
+    "english": "Rejection Sampling",
+    "slide_id": "lec11_s03",
+    "chinese_gold": [
+      "拒绝采样"
+    ],
+    "common_baseline_error": "译成排斥抽样",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 46,
+    "english": "Time to First Token",
+    "slide_id": "lec11_s03",
+    "chinese_gold": [
+      "首字延迟",
+      "首词元延迟"
+    ],
+    "common_baseline_error": "直译为到第一个代币的时间",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 47,
+    "english": "Low-Rank Adaptation",
+    "slide_id": "lec11_s04",
+    "chinese_gold": [
+      "低秩自适应",
+      "LoRA"
+    ],
+    "common_baseline_error": "误译为低排名适应",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 48,
+    "english": "Quantization",
+    "slide_id": "lec11_s04",
+    "chinese_gold": [
+      "量化"
+    ],
+    "common_baseline_error": "误识或译成数量化",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 49,
+    "english": "Mixture of Experts",
+    "slide_id": "lec11_s04",
+    "chinese_gold": [
+      "混合专家",
+      "混合专家模型",
+      "MoE"
+    ],
+    "common_baseline_error": "译成专家混合物",
+    "verified": false,
+    "verified_by": ""
+  },
+  {
+    "index": 50,
+    "english": "Unit Economics",
+    "slide_id": "lec08_s02",
+    "chinese_gold": [
+      "单位经济",
+      "单位经济效益"
+    ],
+    "common_baseline_error": "译成单元经济学",
+    "verified": false,
+    "verified_by": ""
+  }
+]

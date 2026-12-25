@@ -1,0 +1,210 @@
+[
+  {
+    "id": "seg_01",
+    "slide_id": "dm_s01",
+    "speaker_changed": false,
+    "en": "Welcome back to Data Mining, today we start with data preprocessing because raw tables are full of missing values and extreme outliers.",
+    "clauses": [
+      [
+        "Welcome back to Data Mining,",
+        "欢迎回到数据挖掘课，"
+      ],
+      [
+        "today we start with data preprocessing",
+        "今天我们从数据预处理讲起，"
+      ],
+      [
+        "because raw tables are full of missing values and extreme outliers.",
+        "因为原始数据表里到处都是缺失值和极端异常点。"
+      ]
+    ],
+    "asr_glitch": [
+      "preprocessing",
+      "pre processing"
+    ],
+    "start_sec": 0.4,
+    "end_sec": 7.915
+  },
+  {
+    "id": "seg_02",
+    "slide_id": "dm_s01",
+    "speaker_changed": false,
+    "en": "Before computing Euclidean distance, we apply Min-Max scaling or Z-score standardization so large attributes do not dominate the model.",
+    "clauses": [
+      [
+        "Before computing Euclidean distance,",
+        "在计算欧氏距离之前，"
+      ],
+      [
+        "we apply Min-Max scaling or Z-score standardization",
+        "我们会做最小-最大缩放或 Z-score 标准化，"
+      ],
+      [
+        "so large attributes do not dominate the model.",
+        "避免取值范围大的属性主导整个模型。"
+      ]
+    ],
+    "asr_glitch": [
+      "Euclidean",
+      "you clidean"
+    ],
+    "start_sec": 8.765,
+    "end_sec": 16.435
+  },
+  {
+    "id": "seg_03",
+    "slide_id": "dm_s02",
+    "speaker_changed": false,
+    "en": "Now let us move to association rules, where the Apriori algorithm mines frequent itemsets using support, confidence, and lift.",
+    "clauses": [
+      [
+        "Now let us move to association rules,",
+        "现在我们进入关联规则，"
+      ],
+      [
+        "where the Apriori algorithm mines frequent itemsets",
+        "其中 Apriori 算法挖掘频繁项集，"
+      ],
+      [
+        "using support, confidence, and lift.",
+        "并用到支持度、置信度和提升度三个指标。"
+      ]
+    ],
+    "asr_glitch": [
+      "Apriori",
+      "a priori"
+    ],
+    "start_sec": 17.285,
+    "end_sec": 24.85
+  },
+  {
+    "id": "seg_04",
+    "slide_id": "dm_s02",
+    "speaker_changed": false,
+    "en": "By the anti-monotonicity property, if an itemset is infrequent, we immediately prune all of its supersets to save computation.",
+    "clauses": [
+      [
+        "By the anti-monotonicity property,",
+        "根据反单调性原理，"
+      ],
+      [
+        "if an itemset is infrequent,",
+        "如果一个项集本身不频繁，"
+      ],
+      [
+        "we immediately prune all of its supersets to save computation.",
+        "我们就立刻剪掉它的所有超集以节省算力。"
+      ]
+    ],
+    "asr_glitch": [
+      "anti-monotonicity",
+      "anti mono tonicity"
+    ],
+    "start_sec": 25.7,
+    "end_sec": 33.09
+  },
+  {
+    "id": "seg_05",
+    "slide_id": "dm_s03",
+    "speaker_changed": true,
+    "en": "Professor, in K-Means clustering, how does K-Means plus plus prevent poor local optima when choosing initial centroids?",
+    "clauses": [
+      [
+        "Professor, in K-Means clustering,",
+        "教授，在 K-Means 聚类里，"
+      ],
+      [
+        "how does K-Means plus plus prevent poor local optima",
+        "K-Means++ 是怎么防止陷入糟糕的局部最优，"
+      ],
+      [
+        "when choosing initial centroids?",
+        "当它选择初始质心的时候？"
+      ]
+    ],
+    "asr_glitch": [
+      "centroids",
+      "send troy ds"
+    ],
+    "start_sec": 33.94,
+    "end_sec": 41.325
+  },
+  {
+    "id": "seg_06",
+    "slide_id": "dm_s03",
+    "speaker_changed": true,
+    "en": "Great question, K-Means plus plus picks new centroids with probability proportional to squared distance, and we pick K using the Elbow Method.",
+    "clauses": [
+      [
+        "Great question, K-Means plus plus picks new centroids",
+        "好问题，K-Means++ 会选取新的质心，"
+      ],
+      [
+        "with probability proportional to squared distance,",
+        "概率与到已有质心的距离平方成正比，"
+      ],
+      [
+        "and we pick K using the Elbow Method.",
+        "而我们通常用肘部法则来选 K 值。"
+      ]
+    ],
+    "asr_glitch": [
+      "Elbow Method",
+      "elbow message"
+    ],
+    "start_sec": 42.175,
+    "end_sec": 50.385
+  },
+  {
+    "id": "seg_07",
+    "slide_id": "dm_s04",
+    "speaker_changed": false,
+    "en": "Finally, to diagnose overfitting in supervised models, always run k-fold cross-validation and add L1 Lasso or L2 Ridge regularization.",
+    "clauses": [
+      [
+        "Finally, to diagnose overfitting in supervised models,",
+        "最后，为了诊断有监督模型的过拟合，"
+      ],
+      [
+        "always run k-fold cross-validation",
+        "务必跑 k 折交叉验证，"
+      ],
+      [
+        "and add L1 Lasso or L2 Ridge regularization.",
+        "并加入 L1 Lasso 或 L2 Ridge 正则化。"
+      ]
+    ],
+    "asr_glitch": [
+      "overfitting",
+      "over fitting"
+    ],
+    "start_sec": 51.235,
+    "end_sec": 59.895
+  },
+  {
+    "id": "seg_08",
+    "slide_id": "dm_s04",
+    "speaker_changed": false,
+    "en": "And remember, when your fraud dataset has heavily imbalanced classes, evaluate Precision-Recall curves alongside ROC-AUC rather than accuracy alone.",
+    "clauses": [
+      [
+        "And remember, when your fraud dataset has heavily imbalanced classes,",
+        "请记住，当欺诈检测数据存在严重类别不平衡时，"
+      ],
+      [
+        "evaluate Precision-Recall curves alongside ROC-AUC",
+        "要把精确率-召回率曲线和 ROC-AUC 结合起来评估，"
+      ],
+      [
+        "rather than accuracy alone.",
+        "而不能只看准确率。"
+      ]
+    ],
+    "asr_glitch": [
+      "ROC-AUC",
+      "rock a u c"
+    ],
+    "start_sec": 60.745,
+    "end_sec": 69.75
+  }
+]

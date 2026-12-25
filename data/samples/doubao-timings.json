@@ -1,0 +1,824 @@
+[
+  {
+    "seconds": 4.219,
+    "language": "EN",
+    "final": false,
+    "text": "Today"
+  },
+  {
+    "seconds": 4.265,
+    "language": "EN",
+    "final": false,
+    "text": " we"
+  },
+  {
+    "seconds": 4.281,
+    "language": "EN",
+    "final": false,
+    "text": " are"
+  },
+  {
+    "seconds": 4.297,
+    "language": "EN",
+    "final": false,
+    "text": " going"
+  },
+  {
+    "seconds": 4.312,
+    "language": "EN",
+    "final": false,
+    "text": " to"
+  },
+  {
+    "seconds": 4.312,
+    "language": "EN",
+    "final": false,
+    "text": " start"
+  },
+  {
+    "seconds": 4.328,
+    "language": "EN",
+    "final": false,
+    "text": " with"
+  },
+  {
+    "seconds": 4.328,
+    "language": "EN",
+    "final": false,
+    "text": " a"
+  },
+  {
+    "seconds": 4.328,
+    "language": "EN",
+    "final": false,
+    "text": " Hidden"
+  },
+  {
+    "seconds": 4.359,
+    "language": "EN",
+    "final": false,
+    "text": " Markov"
+  },
+  {
+    "seconds": 4.359,
+    "language": "EN",
+    "final": false,
+    "text": " Model"
+  },
+  {
+    "seconds": 4.359,
+    "language": "EN",
+    "final": false,
+    "text": "."
+  },
+  {
+    "seconds": 4.39,
+    "language": "EN",
+    "final": true,
+    "text": "Today we are going to start with a Hidden Markov Model. "
+  },
+  {
+    "seconds": 4.406,
+    "language": "ZH",
+    "final": false,
+    "text": "今天"
+  },
+  {
+    "seconds": 4.437,
+    "language": "ZH",
+    "final": false,
+    "text": "我们"
+  },
+  {
+    "seconds": 4.437,
+    "language": "ZH",
+    "final": false,
+    "text": "将"
+  },
+  {
+    "seconds": 4.453,
+    "language": "ZH",
+    "final": false,
+    "text": "从"
+  },
+  {
+    "seconds": 4.453,
+    "language": "ZH",
+    "final": false,
+    "text": "隐"
+  },
+  {
+    "seconds": 4.469,
+    "language": "ZH",
+    "final": false,
+    "text": "马尔"
+  },
+  {
+    "seconds": 4.484,
+    "language": "ZH",
+    "final": false,
+    "text": "可"
+  },
+  {
+    "seconds": 4.484,
+    "language": "ZH",
+    "final": false,
+    "text": "夫"
+  },
+  {
+    "seconds": 4.484,
+    "language": "ZH",
+    "final": false,
+    "text": "模型"
+  },
+  {
+    "seconds": 4.515,
+    "language": "ZH",
+    "final": false,
+    "text": "开始"
+  },
+  {
+    "seconds": 4.515,
+    "language": "ZH",
+    "final": false,
+    "text": "。"
+  },
+  {
+    "seconds": 4.562,
+    "language": "ZH",
+    "final": true,
+    "text": "今天我们将从隐马尔可夫模型开始。"
+  },
+  {
+    "seconds": 8.562,
+    "language": "EN",
+    "final": false,
+    "text": "For"
+  },
+  {
+    "seconds": 8.594,
+    "language": "EN",
+    "final": false,
+    "text": " this"
+  },
+  {
+    "seconds": 8.594,
+    "language": "EN",
+    "final": false,
+    "text": " decoder"
+  },
+  {
+    "seconds": 8.64,
+    "language": "EN",
+    "final": false,
+    "text": ","
+  },
+  {
+    "seconds": 8.656,
+    "language": "EN",
+    "final": true,
+    "text": "For this decoder, "
+  },
+  {
+    "seconds": 8.703,
+    "language": "ZH",
+    "final": false,
+    "text": "对于"
+  },
+  {
+    "seconds": 8.703,
+    "language": "ZH",
+    "final": false,
+    "text": "这个"
+  },
+  {
+    "seconds": 8.703,
+    "language": "ZH",
+    "final": false,
+    "text": "解码器"
+  },
+  {
+    "seconds": 8.734,
+    "language": "ZH",
+    "final": false,
+    "text": "，"
+  },
+  {
+    "seconds": 8.734,
+    "language": "ZH",
+    "final": true,
+    "text": "对于这个解码器，"
+  },
+  {
+    "seconds": 9.922,
+    "language": "EN",
+    "final": false,
+    "text": "we"
+  },
+  {
+    "seconds": 9.922,
+    "language": "EN",
+    "final": false,
+    "text": " can"
+  },
+  {
+    "seconds": 9.937,
+    "language": "EN",
+    "final": false,
+    "text": " use"
+  },
+  {
+    "seconds": 9.937,
+    "language": "EN",
+    "final": false,
+    "text": " beam"
+  },
+  {
+    "seconds": 9.969,
+    "language": "EN",
+    "final": false,
+    "text": " search"
+  },
+  {
+    "seconds": 9.969,
+    "language": "EN",
+    "final": false,
+    "text": "."
+  },
+  {
+    "seconds": 9.969,
+    "language": "EN",
+    "final": true,
+    "text": "we can use beam search. "
+  },
+  {
+    "seconds": 10.047,
+    "language": "ZH",
+    "final": false,
+    "text": "我们"
+  },
+  {
+    "seconds": 10.047,
+    "language": "ZH",
+    "final": false,
+    "text": "可以"
+  },
+  {
+    "seconds": 10.047,
+    "language": "ZH",
+    "final": false,
+    "text": "使用"
+  },
+  {
+    "seconds": 10.062,
+    "language": "ZH",
+    "final": false,
+    "text": "集"
+  },
+  {
+    "seconds": 10.094,
+    "language": "ZH",
+    "final": false,
+    "text": "束"
+  },
+  {
+    "seconds": 10.094,
+    "language": "ZH",
+    "final": false,
+    "text": "搜索"
+  },
+  {
+    "seconds": 10.094,
+    "language": "ZH",
+    "final": false,
+    "text": "。"
+  },
+  {
+    "seconds": 10.125,
+    "language": "ZH",
+    "final": true,
+    "text": "我们可以使用集束搜索。"
+  },
+  {
+    "seconds": 15.594,
+    "language": "EN",
+    "final": false,
+    "text": "The"
+  },
+  {
+    "seconds": 15.625,
+    "language": "EN",
+    "final": false,
+    "text": " quantity"
+  },
+  {
+    "seconds": 15.625,
+    "language": "EN",
+    "final": false,
+    "text": " that"
+  },
+  {
+    "seconds": 15.625,
+    "language": "EN",
+    "final": false,
+    "text": " we"
+  },
+  {
+    "seconds": 15.656,
+    "language": "EN",
+    "final": false,
+    "text": " minimize"
+  },
+  {
+    "seconds": 15.656,
+    "language": "EN",
+    "final": false,
+    "text": " here"
+  },
+  {
+    "seconds": 15.687,
+    "language": "EN",
+    "final": false,
+    "text": " is"
+  },
+  {
+    "seconds": 15.687,
+    "language": "EN",
+    "final": false,
+    "text": " cross"
+  },
+  {
+    "seconds": 15.734,
+    "language": "EN",
+    "final": false,
+    "text": " entropy"
+  },
+  {
+    "seconds": 15.765,
+    "language": "EN",
+    "final": false,
+    "text": "."
+  },
+  {
+    "seconds": 15.765,
+    "language": "EN",
+    "final": true,
+    "text": "The quantity that we minimize here is cross entropy. "
+  },
+  {
+    "seconds": 15.828,
+    "language": "ZH",
+    "final": false,
+    "text": "我们"
+  },
+  {
+    "seconds": 15.828,
+    "language": "ZH",
+    "final": false,
+    "text": "在这里"
+  },
+  {
+    "seconds": 15.828,
+    "language": "ZH",
+    "final": false,
+    "text": "最小"
+  },
+  {
+    "seconds": 15.844,
+    "language": "ZH",
+    "final": false,
+    "text": "化"
+  },
+  {
+    "seconds": 15.844,
+    "language": "ZH",
+    "final": false,
+    "text": "的"
+  },
+  {
+    "seconds": 15.875,
+    "language": "ZH",
+    "final": false,
+    "text": "量"
+  },
+  {
+    "seconds": 15.875,
+    "language": "ZH",
+    "final": false,
+    "text": "是"
+  },
+  {
+    "seconds": 15.875,
+    "language": "ZH",
+    "final": false,
+    "text": "交叉"
+  },
+  {
+    "seconds": 15.906,
+    "language": "ZH",
+    "final": false,
+    "text": "熵"
+  },
+  {
+    "seconds": 15.906,
+    "language": "ZH",
+    "final": false,
+    "text": "。"
+  },
+  {
+    "seconds": 15.937,
+    "language": "ZH",
+    "final": true,
+    "text": "我们在这里最小化的量是交叉熵。"
+  },
+  {
+    "seconds": 21.5,
+    "language": "EN",
+    "final": false,
+    "text": "The"
+  },
+  {
+    "seconds": 21.515,
+    "language": "EN",
+    "final": false,
+    "text": " next"
+  },
+  {
+    "seconds": 21.515,
+    "language": "EN",
+    "final": false,
+    "text": " technique"
+  },
+  {
+    "seconds": 21.531,
+    "language": "EN",
+    "final": false,
+    "text": " is"
+  },
+  {
+    "seconds": 21.531,
+    "language": "EN",
+    "final": false,
+    "text": " called"
+  },
+  {
+    "seconds": 21.547,
+    "language": "EN",
+    "final": false,
+    "text": " gradient"
+  },
+  {
+    "seconds": 21.547,
+    "language": "EN",
+    "final": false,
+    "text": " cl"
+  },
+  {
+    "seconds": 21.547,
+    "language": "EN",
+    "final": false,
+    "text": "ipping"
+  },
+  {
+    "seconds": 21.578,
+    "language": "EN",
+    "final": false,
+    "text": "."
+  },
+  {
+    "seconds": 21.578,
+    "language": "EN",
+    "final": true,
+    "text": "The next technique is called gradient clipping. "
+  },
+  {
+    "seconds": 21.64,
+    "language": "ZH",
+    "final": false,
+    "text": "下"
+  },
+  {
+    "seconds": 21.64,
+    "language": "ZH",
+    "final": false,
+    "text": "一个"
+  },
+  {
+    "seconds": 21.656,
+    "language": "ZH",
+    "final": false,
+    "text": "技术"
+  },
+  {
+    "seconds": 21.656,
+    "language": "ZH",
+    "final": false,
+    "text": "叫做"
+  },
+  {
+    "seconds": 21.656,
+    "language": "ZH",
+    "final": false,
+    "text": "梯度"
+  },
+  {
+    "seconds": 21.687,
+    "language": "ZH",
+    "final": false,
+    "text": "裁剪"
+  },
+  {
+    "seconds": 21.687,
+    "language": "ZH",
+    "final": false,
+    "text": "。"
+  },
+  {
+    "seconds": 21.687,
+    "language": "ZH",
+    "final": true,
+    "text": "下一个技术叫做梯度裁剪。"
+  },
+  {
+    "seconds": 27.953,
+    "language": "EN",
+    "final": false,
+    "text": "We"
+  },
+  {
+    "seconds": 27.984,
+    "language": "EN",
+    "final": false,
+    "text": " often"
+  },
+  {
+    "seconds": 27.984,
+    "language": "EN",
+    "final": false,
+    "text": " improve"
+  },
+  {
+    "seconds": 28.031,
+    "language": "EN",
+    "final": false,
+    "text": " the"
+  },
+  {
+    "seconds": 28.031,
+    "language": "EN",
+    "final": false,
+    "text": " model"
+  },
+  {
+    "seconds": 28.031,
+    "language": "EN",
+    "final": false,
+    "text": " with"
+  },
+  {
+    "seconds": 28.062,
+    "language": "EN",
+    "final": false,
+    "text": " data"
+  },
+  {
+    "seconds": 28.062,
+    "language": "EN",
+    "final": false,
+    "text": " augmentation"
+  },
+  {
+    "seconds": 28.062,
+    "language": "EN",
+    "final": false,
+    "text": "."
+  },
+  {
+    "seconds": 28.094,
+    "language": "EN",
+    "final": true,
+    "text": "We often improve the model with data augmentation. "
+  },
+  {
+    "seconds": 28.109,
+    "language": "ZH",
+    "final": false,
+    "text": "我们"
+  },
+  {
+    "seconds": 28.14,
+    "language": "ZH",
+    "final": false,
+    "text": "经常"
+  },
+  {
+    "seconds": 28.14,
+    "language": "ZH",
+    "final": false,
+    "text": "通过"
+  },
+  {
+    "seconds": 28.172,
+    "language": "ZH",
+    "final": false,
+    "text": "数据"
+  },
+  {
+    "seconds": 28.172,
+    "language": "ZH",
+    "final": false,
+    "text": "增强"
+  },
+  {
+    "seconds": 28.172,
+    "language": "ZH",
+    "final": false,
+    "text": "来"
+  },
+  {
+    "seconds": 28.203,
+    "language": "ZH",
+    "final": false,
+    "text": "改进"
+  },
+  {
+    "seconds": 28.203,
+    "language": "ZH",
+    "final": false,
+    "text": "模型"
+  },
+  {
+    "seconds": 28.203,
+    "language": "ZH",
+    "final": false,
+    "text": "。"
+  },
+  {
+    "seconds": 28.234,
+    "language": "ZH",
+    "final": true,
+    "text": "我们经常通过数据增强来改进模型。"
+  },
+  {
+    "seconds": 33.625,
+    "language": "EN",
+    "final": false,
+    "text": "The"
+  },
+  {
+    "seconds": 33.656,
+    "language": "EN",
+    "final": false,
+    "text": " metric"
+  },
+  {
+    "seconds": 33.656,
+    "language": "EN",
+    "final": false,
+    "text": " we"
+  },
+  {
+    "seconds": 33.703,
+    "language": "EN",
+    "final": false,
+    "text": " will"
+  },
+  {
+    "seconds": 33.703,
+    "language": "EN",
+    "final": false,
+    "text": " report"
+  },
+  {
+    "seconds": 33.703,
+    "language": "EN",
+    "final": false,
+    "text": " for"
+  },
+  {
+    "seconds": 33.734,
+    "language": "EN",
+    "final": false,
+    "text": " this"
+  },
+  {
+    "seconds": 33.734,
+    "language": "EN",
+    "final": false,
+    "text": " experiment"
+  },
+  {
+    "seconds": 33.734,
+    "language": "EN",
+    "final": false,
+    "text": " is"
+  },
+  {
+    "seconds": 33.765,
+    "language": "EN",
+    "final": false,
+    "text": " perplex"
+  },
+  {
+    "seconds": 33.765,
+    "language": "EN",
+    "final": false,
+    "text": "ity"
+  },
+  {
+    "seconds": 33.765,
+    "language": "EN",
+    "final": false,
+    "text": "."
+  },
+  {
+    "seconds": 33.781,
+    "language": "EN",
+    "final": true,
+    "text": "The metric we will report for this experiment is perplexity. "
+  },
+  {
+    "seconds": 33.812,
+    "language": "ZH",
+    "final": false,
+    "text": "我们"
+  },
+  {
+    "seconds": 33.828,
+    "language": "ZH",
+    "final": false,
+    "text": "将"
+  },
+  {
+    "seconds": 33.828,
+    "language": "ZH",
+    "final": false,
+    "text": "在"
+  },
+  {
+    "seconds": 33.828,
+    "language": "ZH",
+    "final": false,
+    "text": "本次"
+  },
+  {
+    "seconds": 33.859,
+    "language": "ZH",
+    "final": false,
+    "text": "实验"
+  },
+  {
+    "seconds": 33.859,
+    "language": "ZH",
+    "final": false,
+    "text": "中"
+  },
+  {
+    "seconds": 33.859,
+    "language": "ZH",
+    "final": false,
+    "text": "报告"
+  },
+  {
+    "seconds": 33.875,
+    "language": "ZH",
+    "final": false,
+    "text": "的"
+  },
+  {
+    "seconds": 33.89,
+    "language": "ZH",
+    "final": false,
+    "text": "指标"
+  },
+  {
+    "seconds": 33.89,
+    "language": "ZH",
+    "final": false,
+    "text": "是"
+  },
+  {
+    "seconds": 33.922,
+    "language": "ZH",
+    "final": false,
+    "text": "困惑"
+  },
+  {
+    "seconds": 33.922,
+    "language": "ZH",
+    "final": false,
+    "text": "度"
+  },
+  {
+    "seconds": 33.922,
+    "language": "ZH",
+    "final": false,
+    "text": "。"
+  },
+  {
+    "seconds": 33.937,
+    "language": "ZH",
+    "final": true,
+    "text": "我们将在本次实验中报告的指标是困惑度。"
+  }
+]

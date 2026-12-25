@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta id="metaThemeColor" name="theme-color" content="#F4F8FF" />
+  <title>Sona</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFFFFF' stroke='%23E2E6EE' stroke-width='2'/%3E%3Ccircle cx='21' cy='32' r='6.5' fill='%232E3440'/%3E%3Cpath d='M31 22a14 14 0 0 1 0 20' fill='none' stroke='%232E3440' stroke-width='5.5' stroke-linecap='round'/%3E%3Cpath d='M39.5 15a24 24 0 0 1 0 34' fill='none' stroke='%232E3440' stroke-opacity='0.45' stroke-width='5.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/static/styles.css?v=66" />
+</head>
+<body>
+  <div id="app" class="app-root">
+
+    <!-- ==================== P0 首页 ==================== -->
+    <section id="view-home" class="page active" data-page="home">
+      <header class="topbar">
+        <div class="home-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round">
+              <circle cx="7.8" cy="12" r="2.5" fill="currentColor" stroke="none"/>
+              <path d="M11.6 8.3a5.2 5.2 0 0 1 0 7.4"/>
+              <path d="M14.7 5.6a9.0 9.0 0 0 1 0 12.8" stroke-opacity="0.45"/>
+            </svg>
+          </span>
+          <span class="brand-name">Sona</span>
+        </div>
+        <div class="top-right">
+          <button id="homeWalletPill" class="pill" type="button">
+            <span id="homeWalletText">登录领 300 点</span>
+          </button>
+          <button id="btnHomeAvatar" class="avatar" type="button" aria-label="个人主页">我</button>
+        </div>
+      </header>
+
+      <main class="home-scroll">
+        <div class="home-intro">
+          <h1 class="large-title">听懂每一堂课。</h1>
+        </div>
+
+        <!-- 后台录音保护条 -->
+        <div id="homeLiveBanner" class="live-resume-banner hidden">
+          <button id="btnLpbReturn" type="button" style="flex:1;text-align:left;display:flex;align-items:center;">
+            <i class="live-dot"></i>
+            <span id="lpbTitle">录音中 · 00:00</span>
+          </button>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <button id="btnLpbStop" class="link-sm" style="color:var(--red);" type="button">结束</button>
+            <button id="btnLpbArrow" class="link-sm" type="button">回到课堂 ›</button>
+          </div>
+        </div>
+
+        <!-- 演示模式提示 -->
+        <div id="homeDemoTag" class="demo-chip-bar hidden">
+          <span>演练模式 · <strong id="homeDemoCourseName">MDS5110 数据挖掘</strong></span>
+          <button id="btnHomeDisableDemo" class="link-sm" type="button">切回麦克风</button>
+        </div>
+
+        <!-- 主行动卡 -->
+        <button id="btnStartLecture" class="start-lesson" type="button">
+          <b>开启一堂新课</b>
+          <span class="start-desc">实时双语与重点标记</span>
+          <div class="start-foot">
+            <span class="start-action">
+              <svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              开始听课
+            </span>
+          </div>
+        </button>
+
+        <!-- 双辅入口卡 -->
+        <div class="homecards">
+          <button id="btnGoCourseware" class="homecard" type="button">
+            <span class="ic">
+              <svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+            </span>
+            <span class="tx">
+              <b>课件精译</b>
+              <span>PPT · PDF · 拍照重排</span>
+            </span>
+            <span class="chev">›</span>
+          </button>
+
+          <button id="btnGoHistory" class="homecard" type="button">
+            <span class="ic">
+              <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <span class="tx">
+              <b>历史记录</b>
+              <span>课堂与课件归档</span>
+            </span>
+            <span class="chev">›</span>
+          </button>
+        </div>
+
+        <div class="sec">
+          <span>最近</span>
+          <button id="btnHomeSeeAll" class="link-sm" type="button">全部 ›</button>
+        </div>
+        <div id="homeRecentList" class="group">
+          <div class="empty-card" style="box-shadow:none;border:none;">暂无记录，点上方卡片开始第一节课</div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== CLASSROOM CONTAINER (P1 / P6 / P7) ==================== -->
+    <section id="view-classroom" class="page" data-page="classroom">
+      <header class="topbar">
+        <button id="btnClsBack" class="iconbtn" type="button" aria-label="返回">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <button id="clsTitleBtn" class="cls-title-btn" type="button" title="修改标题">新课堂</button>
+        <div class="cls-controls">
+          <button id="btnClsSearch" class="iconbtn" type="button" aria-label="搜索">
+            <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+          <button id="btnClsLang" class="pill" type="button">双语</button>
+          <button id="btnClsMore" class="iconbtn" type="button" aria-label="更多">
+            <svg class="ico" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="cls-head-stack">
+        <div class="segment" role="tablist">
+          <button class="on" data-clstab="p1" type="button" role="tab">字幕</button>
+          <button data-clstab="p6" type="button" role="tab">总结</button>
+          <button data-clstab="p7" type="button" role="tab">标记 <span id="clsMarkBadge" class="badge hidden">0</span></button>
+        </div>
+
+        <div class="recbar" id="clsRecbar">
+          <span id="clsStatusLeft">● 00:00</span>
+          <span id="clsStatusRight">就绪</span>
+        </div>
+
+        <div id="clsAlertBanner" class="cls-alert-banner hidden"></div>
+
+        <div id="clsSearchBar" class="searchbar hidden">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="clsSearchInput" type="search" placeholder="搜索本堂课…" />
+          <span id="clsSearchCount" style="font-size:11px;color:var(--sub);white-space:nowrap;"></span>
+          <button id="btnClsSearchClear" class="link-sm" type="button">收起</button>
+        </div>
+
+        <!-- 暂无课件时彻底隐藏 -->
+        <div id="clsSlideDock" class="hidden" style="display:flex;flex-direction:column;gap:6px;">
+          <div class="ppt-headbar">
+            <span class="ppt-head-l"><span id="slideDockPage">P1/1</span> · <span id="slideDockTitle">课件</span></span>
+            <div class="ppt-head-r">
+              <button id="btnSlidePrev" class="iconbtn" type="button" aria-label="上一页" style="min-width:26px;min-height:26px;">
+                <svg class="ico" viewBox="0 0 24 24" style="width:15px;height:15px;"><path d="M15 6l-6 6 6 6"/></svg>
+              </button>
+              <button id="btnSlideNext" class="iconbtn" type="button" aria-label="下一页" style="min-width:26px;min-height:26px;">
+                <svg class="ico" viewBox="0 0 24 24" style="width:15px;height:15px;"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+              <button id="btnSlidePin" class="pill" type="button" style="min-height:24px;padding:2px 9px;font-size:11px;">设为当前页</button>
+              <button id="btnSlideToggle" class="iconbtn" type="button" aria-label="展开" style="min-width:26px;min-height:26px;">
+                <svg class="ico" id="slideChevSvg" viewBox="0 0 24 24" style="width:15px;height:15px;transition:transform .2s;"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="clsSlideBody" class="flipcard hidden"></div>
+        </div>
+      </div>
+
+      <!-- P1 时间轴 -->
+      <div id="tab-p1" class="cls-panel active">
+        <div id="timelineScroll" class="timeline-scroll">
+          <div id="timelineList" class="tl"></div>
+        </div>
+        <button id="btnBackToLatest" class="back-latest-pill hidden" type="button">↓ 回到最新</button>
+
+        <div id="liveBottomBar" class="bottombar">
+          <button id="btnBarPhoto" class="actbtn" type="button">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+            <span>拍照</span>
+          </button>
+          <button id="btnBarMark" class="actbtn mark-main" type="button">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M6 21V4h11l-2 4 2 4H6"/></svg>
+            <span>标记刚才</span>
+          </button>
+          <button id="btnBarPause" class="actbtn" type="button">
+            <svg class="ico" id="barPauseSvg" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>
+            <span id="barPauseLbl">暂停</span>
+          </button>
+          <button id="btnBarStop" class="actbtn danger" type="button">
+            <svg class="ico" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+            <span>结束</span>
+          </button>
+        </div>
+
+        <div id="replayBottomBar" class="replay-bottom-bar hidden">
+          <div id="replayAudioStrip" class="replay-audio-strip">
+            <button id="btnAudioBack10" class="pill" type="button">-10s</button>
+            <button id="btnAudioPlayPause" class="btn btn-primary btn-sm" type="button">播放</button>
+            <button id="btnAudioFwd10" class="pill" type="button">+10s</button>
+            <input id="replaySeekRange" class="replay-seek" type="range" min="0" max="100" value="0" />
+            <span id="replayTimeLabel" class="replay-time">00:00</span>
+            <button id="btnAudioRate" class="pill" type="button">1.0×</button>
+          </div>
+          <div id="replayNoAudioHint" class="replay-no-audio hidden">原声仅存录音本机，当前可浏览文字与标记</div>
+          <div class="replay-actions-row">
+            <button id="btnReplayContinue" class="btn btn-secondary btn-sm" type="button">继续录这堂课</button>
+            <button id="btnReplayExport" class="btn btn-ghost btn-sm" type="button">导出笔记</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- P6 总结 -->
+      <div id="tab-p6" class="cls-panel">
+        <div class="panel-scroll" style="padding-top:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <span style="font-size:13px;font-weight:650;color:var(--sub);">课堂总结</span>
+            <button id="btnGenerateSummary" class="btn btn-primary btn-sm" type="button">生成总结</button>
+          </div>
+          <div id="summaryContent">
+            <div class="empty-card">点右上角提炼核心结论、术语与考点</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- P7 标记 -->
+      <div id="tab-p7" class="cls-panel">
+        <div class="panel-scroll" style="padding-top:12px;">
+          <div id="marksContent">
+            <div class="empty-card">听课时点击「标记刚才」或字幕旁小旗即可记录</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== P2 课件精译 ==================== -->
+    <section id="view-courseware" class="page" data-page="courseware">
+      <header class="topbar">
+        <button id="btnCwBack" class="iconbtn" type="button" aria-label="返回">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="ttl-center">课件精译</div>
+        <button id="cwWalletPill" class="pill" type="button"><span id="cwWalletText">300 点</span></button>
+      </header>
+
+      <main class="page-scroll">
+        <div class="upload-bar">
+          <label class="upload-act" for="inputDocFile">
+            <input id="inputDocFile" class="sr-file-input" type="file" accept=".pptx,.docx,.pdf,.txt,.md,application/pdf" />
+            <span class="ic-sm"><svg class="ico" viewBox="0 0 24 24"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 17v3h16v-3"/></svg></span>
+            <span>上传文件</span>
+          </label>
+          <label class="upload-act" for="inputPhotoDirect">
+            <input id="inputPhotoDirect" class="sr-file-input" type="file" accept="image/*" />
+            <span class="ic-sm"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg></span>
+            <span>相册选图</span>
+          </label>
+          <label class="upload-act" for="inputPhotoCamera">
+            <input id="inputPhotoCamera" class="sr-file-input" type="file" accept="image/*" capture="environment" />
+            <span class="ic-sm"><svg class="ico" viewBox="0 0 24 24"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+            <span>拍照翻译</span>
+          </label>
+        </div>
+
+        <div id="cwUploadProgress" class="inline-progress hidden" aria-live="polite">
+          <span class="spin-sm" aria-hidden="true"></span>
+          <span id="cwUploadProgressText">正在处理…</span>
+        </div>
+
+        <div class="sec">
+          <span>最近课件</span>
+          <button id="btnRefreshDocs" class="link-sm" type="button">刷新</button>
+        </div>
+        <div id="coursewareDocsList" class="group">
+          <div class="empty-card" style="box-shadow:none;border:none;">支持 PPTX / DOCX / PDF，上传解析免费，精译 1 点/页</div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== P3 课件阅读器 (桌面双栏) ==================== -->
+    <section id="view-reader" class="page" data-page="reader">
+      <header class="topbar">
+        <button id="btnReaderBack" class="iconbtn" type="button" aria-label="返回">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div id="readerTitle" class="ttl-center">课件阅读</div>
+        <div class="cls-controls">
+          <button id="btnReaderToggleOrig" class="pill" type="button">原图</button>
+          <button id="btnReaderLang" class="pill" type="button">双语对照</button>
+          <button id="btnReaderExport" class="tbbtn" type="button">导出</button>
+        </div>
+      </header>
+
+      <div style="padding:10px 14px 6px;background:var(--canvas);">
+        <div class="segment">
+          <button class="on" data-readertab="pages" type="button">逐页精读</button>
+          <button data-readertab="mindmap" type="button">思维导图</button>
+        </div>
+      </div>
+
+      <div id="readerPagesView" style="display:flex;flex-direction:column;flex:1;min-height:0;">
+        <div class="reader-pager">
+          <div style="display:flex;align-items:center;gap:6px;flex:1;min-width:0;">
+            <span id="readerPageStatusChip" class="reader-status-chip">待精译</span>
+            <span id="readerSwipeHint" class="reader-swipe-hint">支持左右滑翻页</span>
+          </div>
+          <div style="display:flex;gap:6px;flex:none;">
+            <button id="btnTranslatePage" class="btn btn-primary btn-sm" type="button">翻译本页 (1 点)</button>
+            <button id="btnTranslateBatch" class="btn btn-secondary btn-sm" type="button">译未译页</button>
+          </div>
+          <div id="readerBatchProgress" class="batch-progress hidden" aria-live="polite">
+            <div class="bp-head">
+              <span id="readerBatchProgressText">准备逐页精译…</span>
+              <span id="readerBatchProgressPct">0%</span>
+            </div>
+            <div class="bp-track"><div id="readerBatchProgressFill" class="bp-fill" style="width:0%"></div></div>
+          </div>
+        </div>
+        <div id="readerSplitGrid" class="reader-split-grid">
+          <div id="readerOrigCol" class="reader-orig-col"></div>
+          <div id="readerReflowCol" class="reader-reflow-col"></div>
+        </div>
+        <footer class="reader-bottom-bar">
+          <button id="btnReaderPrev" class="pager-nav-btn" type="button" aria-label="上一页">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+            <span>上一页</span>
+          </button>
+          <div class="pager-center-info">
+            <span id="readerPageLabel" class="pager-num">1 / 1</span>
+            <span class="pager-sub">左右滑动切页</span>
+          </div>
+          <button id="btnReaderNext" class="pager-nav-btn" type="button" aria-label="下一页">
+            <span>下一页</span>
+            <svg class="ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </footer>
+      </div>
+
+      <div id="readerMindmapView" class="panel-scroll hidden" style="padding-top:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span style="font-size:13px;font-weight:650;color:var(--sub);">点击分支跳转对应页面</span>
+          <button id="btnGenMindmap" class="btn btn-primary btn-sm" type="button">生成导图</button>
+        </div>
+        <div id="mindmapContainer" class="mindmap-tree"></div>
+      </div>
+    </section>
+
+    <!-- ==================== P4 历史记录 ==================== -->
+    <section id="view-history" class="page" data-page="history">
+      <header class="topbar">
+        <button id="btnHistBack" class="iconbtn" type="button" aria-label="返回">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="ttl-center">历史记录</div>
+        <button id="btnHistManage" class="tbbtn" type="button">选择</button>
+      </header>
+
+      <div style="padding:10px 14px 4px;background:var(--bg);">
+        <div class="segment">
+          <button class="on" data-histtab="sessions" type="button">听课记录</button>
+          <button data-histtab="docs" type="button">课件记录</button>
+        </div>
+      </div>
+
+      <main class="page-scroll" style="padding-top:10px;">
+        <div id="historyList" class="group"></div>
+      </main>
+
+      <div id="histBatchBar" class="batchbar hidden">
+        <button id="btnHistSelectAll" class="link-sm" type="button">全选</button>
+        <span id="histSelectedCount" style="font-size:12.5px;color:var(--sub);">已选 0 条</span>
+        <button id="btnHistBatchDelete" class="btn btn-danger-solid btn-sm" type="button">删除</button>
+      </div>
+    </section>
+
+    <!-- ==================== P5 我的与早鸟 5 折钱包 ==================== -->
+    <section id="view-profile" class="page" data-page="profile">
+      <header class="topbar">
+        <button id="btnProfBack" class="iconbtn" type="button" aria-label="返回">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="ttl-center">我的</div>
+        <span style="width:36px;"></span>
+      </header>
+
+      <main class="page-scroll">
+        <!-- 登录卡 -->
+        <section id="authCard" class="surface-card">
+          <div style="font-size:16px;font-weight:700;margin-bottom:4px;">邮箱登录</div>
+          <div style="font-size:12.5px;color:var(--sub);margin-bottom:12px;">首次登录赠送 300 点体验额度</div>
+          <div class="form-row">
+            <input id="inputLoginEmail" class="input-md" type="email" placeholder="输入校园邮箱" />
+            <button id="btnSendOtp" class="btn btn-secondary btn-sm" type="button">获取验证码</button>
+          </div>
+          <div id="devOtpHint" class="hidden" style="margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:600;"></div>
+          <div class="form-row" style="margin-top:10px;">
+            <input id="inputLoginOtp" class="input-md" type="text" inputmode="numeric" maxlength="6" placeholder="6 位验证码" />
+            <button id="btnVerifyOtp" class="btn btn-primary btn-sm" type="button">登录领 300 点</button>
+          </div>
+        </section>
+
+        <!-- 账户与三桶余额卡 -->
+        <section id="walletCard" class="hidden">
+          <div class="group" style="margin-bottom:14px;">
+            <div class="kv">
+              <div>
+                <div id="walletEmail" style="font-weight:650;font-size:14px;">student@cuhk.edu.cn</div>
+                <div style="font-size:11.5px;color:var(--sub);margin-top:2px;">统一算力池 · 多端云同步</div>
+              </div>
+              <button id="btnLogout" class="link-sm" style="color:var(--red);" type="button">退出</button>
+            </div>
+          </div>
+
+          <div class="balance">
+            <div class="s">可用算力点数</div>
+            <div class="n" id="bucketAvailable">0</div>
+            <div class="s" style="margin-top:6px;">
+              冻结中 <strong id="bucketHeld">0</strong> 点 · 预计可听 <strong id="bucketPlayable">0 分钟</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- 早鸟 5 折充值区（极简克制） -->
+        <div class="sec">
+          <span>点数充值</span>
+          <span class="eb-pill">内测 5 折</span>
+        </div>
+        <div id="skuGrid" class="packs"></div>
+        <div class="packs-foot">内测半价，正式版恢复原价 · 永不过期</div>
+        <div id="pendingOrderBox" class="surface-card hidden"></div>
+
+        <!-- 兑换码 & 演练模式 -->
+        <div class="surface-card">
+          <div class="form-row">
+            <input id="inputRedeemCode" class="input-md" type="text" placeholder="输入兑换码（LL-XXXX-...）" />
+            <button id="btnRedeem" class="btn btn-secondary btn-sm" type="button">兑换</button>
+          </div>
+        </div>
+
+        <section id="ledgerCard" class="hidden">
+          <div class="sec">
+            <span>最近明细</span>
+            <button id="btnRefreshLedger" class="link-sm" type="button">刷新</button>
+          </div>
+          <div id="ledgerList" class="group" style="margin-bottom:14px;"></div>
+        </section>
+
+        <div class="group" style="margin-bottom:14px;">
+          <div class="kv">
+            <div>
+              <div style="font-weight:600;">演练外放模式</div>
+              <div style="font-size:11.5px;color:var(--sub);">使用内置专业课样音调试与演示</div>
+            </div>
+            <label class="toggle-switch">
+              <input id="chkDemoMode" type="checkbox" />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div id="demoCoursePicker" class="kv hidden" style="gap:8px;">
+            <button class="pill" data-democourse="datamining" type="button" style="flex:1;justify-content:center;">MDS5110 数据挖掘</button>
+            <button class="pill" data-democourse="csc5051" type="button" style="flex:1;justify-content:center;">CSC5051 大模型</button>
+          </div>
+        </div>
+
+        <div class="group" style="margin-bottom:18px;">
+          <div style="padding:13px 15px;font-size:12px;color:var(--sub);line-height:1.65;">
+            音频按需流式传至云端识别，原声仅存录音本机；查词优先命中本地词库；网页切后台时系统可能暂停采集，已出文字实时落盘。
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- 视觉隐藏但保留可触发态的文件选择器（兼容 iOS / iPadOS Safari） -->
+    <input id="inputLiveCam" class="sr-file-input" type="file" accept="image/*" capture="environment" />
+    <input id="inputLiveAlbum" class="sr-file-input" type="file" accept="image/*" />
+    <input id="inputLiveDeck" class="sr-file-input" type="file" accept=".pptx,.docx,.pdf,.txt,.md,application/pdf" />
+
+    <!-- 词典底部浮层 -->
+    <div id="wordModal" class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="mask" id="wordMask"></div>
+      <div class="sheet">
+        <div class="sheet-head">
+          <div>
+            <h3 id="wmWord" style="margin:0;font-size:20px;font-weight:750;">word</h3>
+            <div style="font-size:12px;color:var(--hint);margin-top:2px;">
+              <span id="wmPhonetic"></span> <span id="wmMeta"></span>
+            </div>
+          </div>
+          <button id="btnCloseWordModal" class="close" type="button" aria-label="关闭">×</button>
+        </div>
+        <div id="wmMeaning" style="margin:10px 0 14px;font-size:14.5px;line-height:1.65;"></div>
+        <div id="wmAiBox" class="hidden" style="background:var(--fill2);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.6;margin-bottom:12px;"></div>
+        <button id="btnWordAiExplain" class="start-action" style="width:100%;min-height:42px;font-size:13px;" type="button">
+          AI 语境精讲
+        </button>
+      </div>
+    </div>
+
+    <!-- 通用确认 / 菜单 / 输入浮层 -->
+    <div id="actionModal" class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="mask" id="actionMask"></div>
+      <div class="sheet">
+        <div class="sheet-head">
+          <h3 id="amTitle" style="margin:0;font-size:17px;font-weight:700;">确认</h3>
+          <button id="btnCloseActionModal" class="close" type="button" aria-label="关闭">×</button>
+        </div>
+        <div id="amBody" style="font-size:13.5px;color:var(--sub);line-height:1.6;"></div>
+        <input id="amInput" class="input-md hidden" type="text" style="margin-top:10px;width:100%;" />
+        <div id="amButtons" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:16px;"></div>
+      </div>
+    </div>
+
+    <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+  </div>
+  <script type="module" src="/static/app.js?v=66"></script>
+</body>
+</html>

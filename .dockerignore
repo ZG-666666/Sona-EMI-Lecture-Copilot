@@ -1,0 +1,25 @@
+# 排除密钥、安卓构建、海报、测试与本地运行时数据库，仅上传运行 Sona 所需代码与词库
+.env
+.env.*
+.git
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+android-sona/
+dist/
+posters_final/
+eval/
+scripts/
+tests/
+vendor/
+data/lecturelens.db
+data/lecturelens.db-wal
+data/lecturelens.db-shm
+data/benchmark/
+data/samples/
+data/redeem_codes_initial.csv
+-w
+*.md
+产品界面原型*.html
+*.ps1

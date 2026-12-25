@@ -1,0 +1,299 @@
+[
+  {
+    "slide_id": "lec04_s01",
+    "deck_title": "Lecture 4: Transformer and Beyond",
+    "page_hint": "Slide 1",
+    "title": "Scaled Dot-Product & Multi-Head Attention",
+    "bullets": [
+      "Compute query-key similarity scaled by sqrt(d_k) to prevent softmax saturation",
+      "Multi-Head Attention projects Q, K, V into parallel representation subspaces",
+      "Residual connections and Layer Normalization stabilize deep Transformer training"
+    ],
+    "hot_words": [
+      "Multi-Head Attention",
+      "Scaled Dot-Product Attention",
+      "Layer Normalization",
+      "softmax"
+    ],
+    "glossary": {
+      "Multi-Head Attention": "多头注意力",
+      "Scaled Dot-Product Attention": "缩放点积注意力",
+      "Layer Normalization": "层归一化",
+      "residual connection": "残差连接"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 4: Transformer and Beyond)"
+  },
+  {
+    "slide_id": "lec04_s02",
+    "deck_title": "Lecture 4: Transformer and Beyond",
+    "page_hint": "Slide 2",
+    "title": "Position Embeddings: Sinusoidal vs RoPE",
+    "bullets": [
+      "Self-attention is permutation-equivariant without explicit position encoding",
+      "Rotary Position Embedding (RoPE) rotates Q and K vectors by relative offset",
+      "Enables length extrapolation beyond pre-training context window"
+    ],
+    "hot_words": [
+      "Rotary Position Embedding",
+      "RoPE",
+      "length extrapolation",
+      "context window"
+    ],
+    "glossary": {
+      "Rotary Position Embedding": "旋转位置编码",
+      "RoPE": "旋转位置编码",
+      "position embedding": "位置编码",
+      "context window": "上下文窗口"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 4: On Position Embeddings)"
+  },
+  {
+    "slide_id": "lec04_s03",
+    "deck_title": "Lecture 4: Transformer and Beyond",
+    "page_hint": "Slide 3",
+    "title": "Empirical Scaling Laws & Perplexity",
+    "bullets": [
+      "Validation perplexity scales as a smooth power-law in compute, data, and parameters",
+      "Chinchilla-optimal training balances model size against training tokens",
+      "Emergent abilities appear sharply on downstream reasoning benchmarks"
+    ],
+    "hot_words": [
+      "Scaling Laws",
+      "perplexity",
+      "Chinchilla",
+      "emergent abilities"
+    ],
+    "glossary": {
+      "Scaling Laws": "缩放定律",
+      "perplexity": "困惑度",
+      "autoregressive": "自回归",
+      "tokenization": "分词"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 4: Scaling Laws)"
+  },
+  {
+    "slide_id": "lec06_s01",
+    "deck_title": "Lecture 6: RL for LLM Post-Training",
+    "page_hint": "Slide 1",
+    "title": "InstructGPT Pipeline & Reward Hacking",
+    "bullets": [
+      "Three stages: SFT, Reward Model (RM) training, and PPO reinforcement learning",
+      "Reward hacking occurs when policy exploits flaws in a learned proxy reward",
+      "KL divergence penalty keeps policy close to the reference SFT distribution"
+    ],
+    "hot_words": [
+      "InstructGPT",
+      "Reward Model",
+      "Reward Hacking",
+      "KL divergence penalty",
+      "PPO"
+    ],
+    "glossary": {
+      "reward hacking": "奖励黑客",
+      "KL divergence penalty": "KL散度惩罚",
+      "Proximal Policy Optimization": "近端策略优化",
+      "reward model": "奖励模型"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 6: RL for LLM Post-Training)"
+  },
+  {
+    "slide_id": "lec06_s02",
+    "deck_title": "Lecture 6: RL for LLM Post-Training",
+    "page_hint": "Slide 2",
+    "title": "Direct Preference Optimization (DPO)",
+    "bullets": [
+      "Eliminates explicit reward modeling and online RL sampling loop",
+      "Reparameterizes reward in terms of policy and reference log-ratio",
+      "Optimizes directly on chosen vs rejected preference pairs"
+    ],
+    "hot_words": [
+      "Direct Preference Optimization",
+      "DPO",
+      "preference pairs",
+      "RLHF"
+    ],
+    "glossary": {
+      "Direct Preference Optimization": "直接偏好优化",
+      "DPO": "直接偏好优化",
+      "RLHF": "基于人类反馈的强化学习",
+      "reference policy": "参考策略"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 6: DPO)"
+  },
+  {
+    "slide_id": "lec06_s03",
+    "deck_title": "Lecture 6: RL for LLM Post-Training",
+    "page_hint": "Slide 3",
+    "title": "GRPO, DeepSeek-R1 & Reasoning RL",
+    "bullets": [
+      "Group Relative Policy Optimization (GRPO) removes the critic network",
+      "Normalizes advantages within a group of sampled rollouts per prompt",
+      "DAPO and DeepSeek-R1 use verifiable rule rewards for long chain-of-thought"
+    ],
+    "hot_words": [
+      "GRPO",
+      "Group Relative Policy Optimization",
+      "DeepSeek-R1",
+      "DAPO",
+      "verifiable reward"
+    ],
+    "glossary": {
+      "Group Relative Policy Optimization": "组相对策略优化",
+      "GRPO": "组相对策略优化",
+      "chain of thought": "思维链",
+      "policy gradient": "策略梯度"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 6: GRPO & DeepSeek-R1)"
+  },
+  {
+    "slide_id": "lec08_s01",
+    "deck_title": "Lecture 8: Final Projects & Research Sharing",
+    "page_hint": "Slide 24-27",
+    "title": "Domain LLMs & Hybrid Feedback (HuatuoGPT / Soundwave)",
+    "bullets": [
+      "HuatuoGPT combines distilled instruction data with real-world doctor data",
+      "RLMF aligns medical LLMs using mixed feedback from ChatGPT and physicians",
+      "Soundwave aligns speech and text with 1/50 training data via CTC loss"
+    ],
+    "hot_words": [
+      "HuatuoGPT",
+      "RLMF",
+      "Soundwave",
+      "CTC loss",
+      "AceGPT"
+    ],
+    "glossary": {
+      "mixed feedback": "混合反馈",
+      "distilled data": "蒸馏数据",
+      "CTC loss": "CTC损失",
+      "vocabulary expansion": "词表扩展"
+    },
+    "source": "Lecture08_Final_Projects_and_Research_Sharing.pdf (pp. 24-27)"
+  },
+  {
+    "slide_id": "lec08_s02",
+    "deck_title": "Lecture 8: Final Projects & Research Sharing",
+    "page_hint": "Slide 46-47",
+    "title": "Track H: AI Entrepreneurship & Unit Economics",
+    "bullets": [
+      "Problem before product: 10 Mom Test interviews about past behaviour",
+      "AI unit economics: cost per active user vs ARPU and CAC",
+      "PMF signals: retention curves and Sean Ellis test >= 40% very disappointed"
+    ],
+    "hot_words": [
+      "Mom Test",
+      "Lean Canvas",
+      "unit economics",
+      "Sean Ellis test",
+      "ARPU",
+      "CAC"
+    ],
+    "glossary": {
+      "unit economics": "单位经济效益",
+      "retention curve": "留存曲线",
+      "willingness to pay": "付费意愿",
+      "product market fit": "产品市场契合度"
+    },
+    "source": "Lecture08_Final_Projects_and_Research_Sharing.pdf (pp. 46-47)"
+  },
+  {
+    "slide_id": "lec11_s01",
+    "deck_title": "Lecture 11: Efficiency in LLMs",
+    "page_hint": "Slide 1",
+    "title": "FlashAttention & IO-Aware Exact Attention",
+    "bullets": [
+      "Standard attention materializes N x N attention matrix in slow HBM",
+      "FlashAttention uses tiling and online softmax inside fast SRAM",
+      "Achieves exact attention output with linear memory complexity"
+    ],
+    "hot_words": [
+      "FlashAttention",
+      "HBM",
+      "SRAM",
+      "tiling",
+      "online softmax"
+    ],
+    "glossary": {
+      "FlashAttention": "FlashAttention高效注意力",
+      "memory bandwidth": "内存带宽",
+      "tiling": "分块计算",
+      "kernel fusion": "算子融合"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 11: FlashAttention)"
+  },
+  {
+    "slide_id": "lec11_s02",
+    "deck_title": "Lecture 11: Efficiency in LLMs",
+    "page_hint": "Slide 2",
+    "title": "vLLM Serving & PagedAttention",
+    "bullets": [
+      "Autoregressive decoding caches past keys and values (KV Cache)",
+      "Contiguous KV allocation wastes memory via internal fragmentation",
+      "PagedAttention manages KV blocks non-contiguously like OS virtual memory"
+    ],
+    "hot_words": [
+      "PagedAttention",
+      "vLLM",
+      "KV cache",
+      "Key Value Cache",
+      "memory fragmentation"
+    ],
+    "glossary": {
+      "PagedAttention": "分页注意力",
+      "Key Value Cache": "键值缓存",
+      "KV cache": "键值缓存",
+      "continuous batching": "连续批处理"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 11: vLLM PagedAttention)"
+  },
+  {
+    "slide_id": "lec11_s03",
+    "deck_title": "Lecture 11: Efficiency in LLMs",
+    "page_hint": "Slide 3",
+    "title": "Speculative Decoding",
+    "bullets": [
+      "Small draft model proposes K candidate tokens autoregressively",
+      "Target model verifies all K tokens in one parallel forward pass",
+      "Lossless rejection sampling preserves the exact target distribution"
+    ],
+    "hot_words": [
+      "Speculative Decoding",
+      "draft model",
+      "target model",
+      "rejection sampling"
+    ],
+    "glossary": {
+      "speculative decoding": "投机解码",
+      "draft model": "草稿模型",
+      "rejection sampling": "拒绝采样",
+      "time to first token": "首字延迟"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 11: Speculative Decoding)"
+  },
+  {
+    "slide_id": "lec11_s04",
+    "deck_title": "Lecture 11: Efficiency in LLMs",
+    "page_hint": "Slide 4",
+    "title": "Parameter-Efficient Fine-Tuning & Sparse MoE",
+    "bullets": [
+      "Low-Rank Adaptation (LoRA) freezes base weights and injects low-rank matrices",
+      "QLoRA combines 4-bit NormalFloat quantization with LoRA adapters",
+      "Mixture of Experts (MoE) activates sparse top-k experts per token"
+    ],
+    "hot_words": [
+      "Low-Rank Adaptation",
+      "LoRA",
+      "QLoRA",
+      "Mixture of Experts",
+      "MoE",
+      "ZeRO"
+    ],
+    "glossary": {
+      "low rank adaptation": "低秩自适应",
+      "quantization": "量化",
+      "mixture of experts": "混合专家模型",
+      "load balancing": "负载均衡"
+    },
+    "source": "CSC5051 Fall 2026 Syllabus (Lecture 11: LoRA, QLoRA, Switch Transformers)"
+  }
+]
