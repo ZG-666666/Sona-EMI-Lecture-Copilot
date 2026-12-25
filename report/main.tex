@@ -13,7 +13,7 @@
 \input{user_study_data}
 
 \makeatletter
-\renewcommand{\@noticestring}{CUHK-Shenzhen CSC5051 / CSC6052 / MDS5110 Natural Language Processing, Fall 2026 --- Final Project Report (Track H).}
+\renewcommand{\@noticestring}{CUHK-Shenzhen CSC5051 / CSC6052 / MDS5110 Natural Language Processing, Fall 2026 --- Final Project Report (Track H). Code: \url{https://github.com/ZG-666666/Sona-EMI-Lecture-Copilot}}
 \makeatother
 
 \title{Sona (formerly LectureLens): Slide-Grounded Live Lecture Translation and Confusion Anchoring for EMI Classrooms}
@@ -59,7 +59,7 @@ Sona anchors live audio, slide images, instant word lookup, and confusion marks 
 \begin{itemize}
   \item \textbf{Controlled live-API grounding study.} We run a matched two-seed ablation on live Volcengine SAUC~2.0 and Ark streaming APIs (clean and 12\,dB noisy), auditing \emph{any-stream} versus strict \emph{final-only} accuracy to expose draft overwrites instead of inflating scores.
   \item \textbf{Four evidence-backed pivots.} We replace formula-breaking bbox inpainting (11.53\,s) with 5-block mirror reflow; replace an 85-word table with a 0.93\,MB cache plus 770k-entry SQLite ECDICT (1.74\,ms mean); replace visible-row marks with a $[-8\,\text{s}, +2\,\text{s}]$ audio-clock window; and replace a BYOK/180-point cliff with a 300-point three-bucket ledger.
-  \item \textbf{Red-teamed, user-validated Track~H prototype.} Sona runs live on Railway and as a 4.84\,MB Android APK, backed by 38/38 automated tests, a unit-economics ledger, zero-key replay traces, and $N{=}10$ Mom Test interviews across 7 majors (60\% Sean Ellis PMF, 80\% positive WTP).
+  \item \textbf{Red-teamed, user-validated Track~H prototype.} Sona runs live on Railway and as a 4.84\,MB Android APK, backed by 38/38 automated tests, a unit-economics ledger, \href{https://github.com/ZG-666666/Sona-EMI-Lecture-Copilot}{public replay traces}, and $N{=}10$ Mom Test interviews across 7 majors (60\% Sean Ellis PMF, 80\% positive WTP).
 \end{itemize}
 
 \section{Related Work}
@@ -315,9 +315,13 @@ V64/V65 & Chinese-then-English switch + SAUC \texttt{definite} array & Zero cros
 \end{tabularx}
 \end{table}
 
+\textbf{Public repository:} \url{https://github.com/ZG-666666/Sona-EMI-Lecture-Copilot}
+
 \textbf{One-command reproducibility (no API key required for replay):}
 {\footnotesize
 \begin{verbatim}
+git clone https://github.com/ZG-666666/Sona-EMI-Lecture-Copilot.git
+cd Sona-EMI-Lecture-Copilot
 pip install -r requirements.txt
 python eval/run_ablation.py --replay data/benchmark/volc_sauc_clean_ablation.json
 python eval/run_ablation.py --replay data/benchmark/volc_sauc_noisy_ablation.json

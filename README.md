@@ -5,6 +5,7 @@
 
 > **Research Question:** Can grounding a streaming speech-to-Chinese cascade in the active lecture slide improve technical terminology accuracy and tail latency for non-native EMI students—at a sustainable cost below ¥1.25 per lecture hour?
 
+- **Public Repository:** https://github.com/ZG-666666/Sona-EMI-Lecture-Copilot
 - **Live Cloud Demo:** https://sona-web-production-218d6730.up.railway.app
 - **Authors:** Zang Gao (`226040198`) · Siying Chen (`225040309`) · Ziyu Kuang (`225040349`)
 - **Final Report PDF:** [`report/Sona_Final_Report.pdf`](report/Sona_Final_Report.pdf) (compiled from [`report/main.tex`](report/main.tex))
