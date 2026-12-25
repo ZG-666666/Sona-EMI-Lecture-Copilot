@@ -7,17 +7,18 @@
       "headwords": 26950,
       "lemmas": 25015
     },
-    "ecdict_available": false,
-    "ecdict_db_mb": 0.0,
-    "ecdict_words": null,
+    "ecdict_available": true,
+    "ecdict_db_mb": 65.65,
+    "ecdict_words": 770238,
     "total_queries": 1000,
     "unique_queries": 60,
-    "mean_ms": 0.0037,
-    "median_ms": 0.0034,
-    "p99_ms": 0.0095,
+    "mean_ms": 1.7403,
+    "median_ms": 1.7092,
+    "p99_ms": 2.6396,
     "mode_counts": {
       "offline_dictionary": 233,
-      "offline_fallback": 767
+      "offline_fallback": 671,
+      "ecdict_sqlite": 96
     }
   },
   "doc_parser": {
@@ -25,9 +26,9 @@
     "slides": 5,
     "fixture_bytes": 2508,
     "iterations": 50,
-    "mean_ms": 1.158,
-    "median_ms": 1.008,
-    "p99_ms": 7.129
+    "mean_ms": 1.086,
+    "median_ms": 0.93,
+    "p99_ms": 4.031
   },
   "blind_mark_recall": {
     "available": true,

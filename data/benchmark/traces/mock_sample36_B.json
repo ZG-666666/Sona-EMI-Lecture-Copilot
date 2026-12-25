@@ -1,0 +1,146 @@
+[
+  {
+    "seconds": 3.32,
+    "language": "EN",
+    "final": false,
+    "text": "In this lecture, we"
+  },
+  {
+    "seconds": 3.69,
+    "language": "EN",
+    "final": true,
+    "text": "In this lecture, we focus on hidden Markov model."
+  },
+  {
+    "seconds": 3.82,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们使用了hid"
+  },
+  {
+    "seconds": 4.05,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了hidden Markov model。"
+  },
+  {
+    "seconds": 8.99,
+    "language": "EN",
+    "final": false,
+    "text": "In this lecture, we"
+  },
+  {
+    "seconds": 9.36,
+    "language": "EN",
+    "final": true,
+    "text": "In this lecture, we focus on beam search."
+  },
+  {
+    "seconds": 9.49,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们使用"
+  },
+  {
+    "seconds": 9.72,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了beam search。"
+  },
+  {
+    "seconds": 15.04,
+    "language": "EN",
+    "final": false,
+    "text": "In this lecture, we"
+  },
+  {
+    "seconds": 15.41,
+    "language": "EN",
+    "final": true,
+    "text": "In this lecture, we focus on cross entropy."
+  },
+  {
+    "seconds": 15.54,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们使用了"
+  },
+  {
+    "seconds": 15.77,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了cross entropy。"
+  },
+  {
+    "seconds": 20.82,
+    "language": "EN",
+    "final": false,
+    "text": "In this lecture, we"
+  },
+  {
+    "seconds": 21.19,
+    "language": "EN",
+    "final": true,
+    "text": "In this lecture, we focus on gradient clipping."
+  },
+  {
+    "seconds": 21.32,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们使用了gr"
+  },
+  {
+    "seconds": 21.55,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了gradient clipping。"
+  },
+  {
+    "seconds": 26.65,
+    "language": "EN",
+    "final": false,
+    "text": "In this lecture, we"
+  },
+  {
+    "seconds": 27.02,
+    "language": "EN",
+    "final": true,
+    "text": "In this lecture, we focus on data augmentation."
+  },
+  {
+    "seconds": 27.15,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们使用了da"
+  },
+  {
+    "seconds": 27.38,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了data augmentation。"
+  },
+  {
+    "seconds": 32.93,
+    "language": "EN",
+    "final": false,
+    "text": "In this lecture,"
+  },
+  {
+    "seconds": 33.3,
+    "language": "EN",
+    "final": true,
+    "text": "In this lecture, we focus on perplexity."
+  },
+  {
+    "seconds": 33.43,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们使"
+  },
+  {
+    "seconds": 33.66,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了perplexity。"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "seconds": 8.415,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation subspaces at"
+  },
+  {
+    "seconds": 8.785,
+    "language": "EN",
+    "final": true,
+    "text": "To attend to information from different representation subspaces at the same time, the Transformer uses multi hat attention."
+  },
+  {
+    "seconds": 8.915,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，"
+  },
+  {
+    "seconds": 9.145,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了多帽注意。"
+  },
+  {
+    "seconds": 16.71,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute"
+  },
+  {
+    "seconds": 17.08,
+    "language": "EN",
+    "final": true,
+    "text": "Modern open language models replace absolute positional encodings with rope tree position embedding."
+  },
+  {
+    "seconds": 17.21,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我"
+  },
+  {
+    "seconds": 17.44,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了绳树位置嵌入。"
+  },
+  {
+    "seconds": 25.325,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers"
+  },
+  {
+    "seconds": 25.695,
+    "language": "EN",
+    "final": true,
+    "text": "Before training a flagship model, researchers predict its validation loss using scaling laws."
+  },
+  {
+    "seconds": 25.825,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，"
+  },
+  {
+    "seconds": 26.055,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了攀爬法律。"
+  },
+  {
+    "seconds": 34.72,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy"
+  },
+  {
+    "seconds": 35.09,
+    "language": "EN",
+    "final": true,
+    "text": "When a policy exploits loopholes in the proxy score without improving helpfulness, we call it reward hacking."
+  },
+  {
+    "seconds": 35.22,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，"
+  },
+  {
+    "seconds": 35.45,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了报酬砍杀。"
+  },
+  {
+    "seconds": 44.09,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from"
+  },
+  {
+    "seconds": 44.46,
+    "language": "EN",
+    "final": true,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a k l divergence penalty."
+  },
+  {
+    "seconds": 44.59,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我"
+  },
+  {
+    "seconds": 44.82,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了KL分歧罚款。"
+  },
+  {
+    "seconds": 53.88,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first,"
+  },
+  {
+    "seconds": 54.25,
+    "language": "EN",
+    "final": true,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with direct preference optimization."
+  },
+  {
+    "seconds": 54.38,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们"
+  },
+  {
+    "seconds": 54.61,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了直接喜好最佳化。"
+  },
+  {
+    "seconds": 64.555,
+    "language": "EN",
+    "final": false,
+    "text": "DeepSeek drops the critic network by estimating relative advantages"
+  },
+  {
+    "seconds": 64.925,
+    "language": "EN",
+    "final": true,
+    "text": "DeepSeek drops the critic network by estimating relative advantages inside each rollout batch using group relative policy optimization."
+  },
+  {
+    "seconds": 65.055,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我们"
+  },
+  {
+    "seconds": 65.285,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了团体关系政策优化。"
+  },
+  {
+    "seconds": 74.83,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast SRAM"
+  },
+  {
+    "seconds": 75.2,
+    "language": "EN",
+    "final": true,
+    "text": "By keeping intermediate attention blocks inside fast SRAM via tiling, GPUs accelerate training with flesh attention."
+  },
+  {
+    "seconds": 75.33,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，"
+  },
+  {
+    "seconds": 75.56,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了肉体注意。"
+  },
+  {
+    "seconds": 84.89,
+    "language": "EN",
+    "final": false,
+    "text": "During long autoregressive generation, storing past attention"
+  },
+  {
+    "seconds": 85.26,
+    "language": "EN",
+    "final": true,
+    "text": "During long autoregressive generation, storing past attention states avoids recomputation through a key value cash."
+  },
+  {
+    "seconds": 85.39,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我"
+  },
+  {
+    "seconds": 85.62,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了关键价值现金。"
+  },
+  {
+    "seconds": 95.455,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages in operating"
+  },
+  {
+    "seconds": 95.825,
+    "language": "EN",
+    "final": true,
+    "text": "Inspired by virtual memory pages in operating systems, vLLM eliminates memory fragmentation using page attention."
+  },
+  {
+    "seconds": 95.955,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，"
+  },
+  {
+    "seconds": 96.185,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了页面注意。"
+  },
+  {
+    "seconds": 105.9,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution,"
+  },
+  {
+    "seconds": 106.27,
+    "language": "EN",
+    "final": true,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for speculative decoding."
+  },
+  {
+    "seconds": 106.4,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，"
+  },
+  {
+    "seconds": 106.63,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了猜测破译。"
+  },
+  {
+    "seconds": 116.275,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the pretrained weights"
+  },
+  {
+    "seconds": 116.645,
+    "language": "EN",
+    "final": true,
+    "text": "When GPU memory is tight, we freeze the pretrained weights and fine tune small rank matrices via low rank adaptation."
+  },
+  {
+    "seconds": 116.775,
+    "language": "ZH",
+    "final": false,
+    "text": "为了处理相关步骤，我"
+  },
+  {
+    "seconds": 117.005,
+    "language": "ZH",
+    "final": true,
+    "text": "为了处理相关步骤，我们使用了低排名适应。"
+  }
+]

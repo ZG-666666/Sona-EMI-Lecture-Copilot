@@ -1,0 +1,290 @@
+[
+  {
+    "seconds": 8.415,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation subspaces"
+  },
+  {
+    "seconds": 8.785,
+    "language": "EN",
+    "final": true,
+    "text": "To attend to information from different representation subspaces at the same time, the Transformer uses Multi-Head Attention."
+  },
+  {
+    "seconds": 8.915,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了多头注意力"
+  },
+  {
+    "seconds": 9.145,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了多头注意力（Multi-Head Attention）。"
+  },
+  {
+    "seconds": 16.71,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute"
+  },
+  {
+    "seconds": 17.08,
+    "language": "EN",
+    "final": true,
+    "text": "Modern open language models replace absolute positional encodings with Rotary Position Embedding."
+  },
+  {
+    "seconds": 17.21,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了旋转位置编码（R"
+  },
+  {
+    "seconds": 17.44,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了旋转位置编码（Rotary Position Embedding）。"
+  },
+  {
+    "seconds": 25.325,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers"
+  },
+  {
+    "seconds": 25.695,
+    "language": "EN",
+    "final": true,
+    "text": "Before training a flagship model, researchers predict its validation loss using Scaling Laws."
+  },
+  {
+    "seconds": 25.825,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了"
+  },
+  {
+    "seconds": 26.055,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了缩放定律（Scaling Laws）。"
+  },
+  {
+    "seconds": 34.72,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy"
+  },
+  {
+    "seconds": 35.09,
+    "language": "EN",
+    "final": true,
+    "text": "When a policy exploits loopholes in the proxy score without improving helpfulness, we call it Reward Hacking."
+  },
+  {
+    "seconds": 35.22,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了奖"
+  },
+  {
+    "seconds": 35.45,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了奖励黑客（Reward Hacking）。"
+  },
+  {
+    "seconds": 44.09,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far"
+  },
+  {
+    "seconds": 44.46,
+    "language": "EN",
+    "final": true,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a KL Divergence Penalty."
+  },
+  {
+    "seconds": 44.59,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了KL散度惩罚"
+  },
+  {
+    "seconds": 44.82,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了KL散度惩罚（KL Divergence Penalty）。"
+  },
+  {
+    "seconds": 53.88,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first,"
+  },
+  {
+    "seconds": 54.25,
+    "language": "EN",
+    "final": true,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with Direct Preference Optimization."
+  },
+  {
+    "seconds": 54.38,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了直接偏好优化（Dir"
+  },
+  {
+    "seconds": 54.61,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了直接偏好优化（Direct Preference Optimization）。"
+  },
+  {
+    "seconds": 64.555,
+    "language": "EN",
+    "final": false,
+    "text": "DeepSeek drops the critic network by estimating relative advantages"
+  },
+  {
+    "seconds": 64.925,
+    "language": "EN",
+    "final": true,
+    "text": "DeepSeek drops the critic network by estimating relative advantages inside each rollout batch using Group Relative Policy Optimization."
+  },
+  {
+    "seconds": 65.055,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了组相对策略优化（Group"
+  },
+  {
+    "seconds": 65.285,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了组相对策略优化（Group Relative Policy Optimization）。"
+  },
+  {
+    "seconds": 74.83,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast"
+  },
+  {
+    "seconds": 75.2,
+    "language": "EN",
+    "final": true,
+    "text": "By keeping intermediate attention blocks inside fast SRAM via tiling, GPUs accelerate training with FlashAttention."
+  },
+  {
+    "seconds": 75.33,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了FlashA"
+  },
+  {
+    "seconds": 75.56,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了FlashAttention（FlashAttention）。"
+  },
+  {
+    "seconds": 84.89,
+    "language": "EN",
+    "final": false,
+    "text": "During long autoregressive generation, storing past attention"
+  },
+  {
+    "seconds": 85.26,
+    "language": "EN",
+    "final": true,
+    "text": "During long autoregressive generation, storing past attention states avoids recomputation through a Key Value Cache."
+  },
+  {
+    "seconds": 85.39,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了键值"
+  },
+  {
+    "seconds": 85.62,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了键值缓存（Key Value Cache）。"
+  },
+  {
+    "seconds": 95.455,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages in operating"
+  },
+  {
+    "seconds": 95.825,
+    "language": "EN",
+    "final": true,
+    "text": "Inspired by virtual memory pages in operating systems, vLLM eliminates memory fragmentation using PagedAttention."
+  },
+  {
+    "seconds": 95.955,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了分页"
+  },
+  {
+    "seconds": 96.185,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了分页注意力（PagedAttention）。"
+  },
+  {
+    "seconds": 105.9,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution,"
+  },
+  {
+    "seconds": 106.27,
+    "language": "EN",
+    "final": true,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for Speculative Decoding."
+  },
+  {
+    "seconds": 106.4,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了投机解码"
+  },
+  {
+    "seconds": 106.63,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了投机解码（Speculative Decoding）。"
+  },
+  {
+    "seconds": 116.275,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the pretrained"
+  },
+  {
+    "seconds": 116.645,
+    "language": "EN",
+    "final": true,
+    "text": "When GPU memory is tight, we freeze the pretrained weights and fine tune small rank matrices via Low-Rank Adaptation."
+  },
+  {
+    "seconds": 116.775,
+    "language": "ZH",
+    "final": false,
+    "text": "为了解决本页中的核心问题，课堂引入了低秩自适"
+  },
+  {
+    "seconds": 117.005,
+    "language": "ZH",
+    "final": true,
+    "text": "为了解决本页中的核心问题，课堂引入了低秩自适应（Low-Rank Adaptation）。"
+  }
+]

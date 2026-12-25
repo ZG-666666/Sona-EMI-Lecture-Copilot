@@ -1,0 +1,8659 @@
+[
+  {
+    "seconds": 1.12,
+    "language": "EN",
+    "final": false,
+    "text": "to",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 1.44,
+    "language": "EN",
+    "final": false,
+    "text": "To attend.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 1.68,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 2.08,
+    "language": "ZH",
+    "final": false,
+    "text": "参加",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 2.08,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 2.16,
+    "language": "ZH",
+    "final": false,
+    "text": "参加。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 2.16,
+    "language": "ZH",
+    "final": false,
+    "text": "参加。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 2.4,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 2.72,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 3.12,
+    "language": "ZH",
+    "final": false,
+    "text": "关注",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 3.2,
+    "language": "ZH",
+    "final": false,
+    "text": "关注信息",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 3.2,
+    "language": "ZH",
+    "final": false,
+    "text": "关注信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 3.2,
+    "language": "ZH",
+    "final": false,
+    "text": "关注信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.0,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 4.16,
+    "language": "ZH",
+    "final": false,
+    "text": "关注",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.24,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, sub.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同来源",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同来源的",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同来源的信息",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同来源的信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.32,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同来源的信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.56,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation subspecies.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 4.88,
+    "language": "ZH",
+    "final": false,
+    "text": "关注",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 4.88,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 5.04,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.04,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.04,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同表征",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.12,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同表征的",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.12,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同表征的信息",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.12,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同表征的信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.12,
+    "language": "ZH",
+    "final": false,
+    "text": "关注来自不同表征的信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 5.28,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 5.92,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time, the.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 6.32,
+    "language": "ZH",
+    "final": false,
+    "text": "同时",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.56,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time, the transformer.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 6.64,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.64,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.64,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、不同",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、不同亚种",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、不同亚种的",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、不同亚种的信息",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、不同亚种的信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时关注来自不同表征、不同亚种的信息。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 6.88,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time, the transformer uses.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 7.52,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time, the transformer uses multi.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 7.84,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time, the transformer uses multihead.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 8.0,
+    "language": "ZH",
+    "final": false,
+    "text": "同时",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.08,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.08,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.08,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.16,
+    "language": "EN",
+    "final": false,
+    "text": "To attend to information from different representation, subspecies at the same time, the transformer uses multihead attention.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 8.24,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.24,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.24,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.24,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的信息",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的信息，",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的信息，即",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的信息，即 transformer",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的信息，即 transformer。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "ZH",
+    "final": false,
+    "text": "同时处理来自不同表征子物种的信息，即 transformer。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 8.72,
+    "language": "EN",
+    "final": true,
+    "text": "To attend to information from different representation, subspecies at the same time, the transformer uses multihead attention.",
+    "utterance_id": "sauc_1",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 9.44,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer ",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用了",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用了多头",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用了多头注意力",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用了多头注意力机制",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用了多头注意力机制。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 9.68,
+    "language": "ZH",
+    "final": true,
+    "text": "为了同时处理来自不同表征子空间的信息，Transformer 采用了多头注意力机制。",
+    "utterance_id": "sauc_1"
+  },
+  {
+    "seconds": 11.76,
+    "language": "EN",
+    "final": false,
+    "text": "Modern.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 12.08,
+    "language": "EN",
+    "final": false,
+    "text": "Modern, open.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 12.4,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 12.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 12.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代、",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 12.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代、开放",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 12.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代、开放。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 12.96,
+    "language": "ZH",
+    "final": false,
+    "text": "现代、开放。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 13.04,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 13.36,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 13.44,
+    "language": "ZH",
+    "final": false,
+    "text": "现代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 13.52,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 13.52,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 13.52,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 13.6,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.0,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 14.64,
+    "language": "ZH",
+    "final": false,
+    "text": "现代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.64,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute positioning.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 14.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 14.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.28,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute positioning with.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 15.52,
+    "language": "ZH",
+    "final": false,
+    "text": "现代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.6,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute positioning with rotary.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 15.6,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.6,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.6,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.76,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.76,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.76,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了绝对",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.76,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了绝对定位",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.76,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了绝对定位。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.76,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开放语言模型取代了绝对定位。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 15.92,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute positioning with rotary position.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 16.56,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute positioning with rotary position embedding.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 16.64,
+    "language": "ZH",
+    "final": false,
+    "text": "现代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.64,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.64,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.64,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.72,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代了",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代了绝对",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代了绝对位置",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代了绝对位置编码",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代了绝对位置编码。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转式位置编码取代了绝对位置编码。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 16.88,
+    "language": "EN",
+    "final": false,
+    "text": "Modern open language models replace absolute positioning with rotary position embedding.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 16.96,
+    "language": "EN",
+    "final": true,
+    "text": "Modern open language models replace absolute positioning with rotary position embedding.",
+    "utterance_id": "sauc_2",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 18.64,
+    "language": "ZH",
+    "final": false,
+    "text": "现代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.8,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码取代",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码取代了",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.88,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码取代了绝对",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 18.96,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码取代了绝对位置",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 19.04,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码取代了绝对位置编码",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 19.04,
+    "language": "ZH",
+    "final": false,
+    "text": "现代开源语言模型用旋转位置编码取代了绝对位置编码。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 19.04,
+    "language": "ZH",
+    "final": true,
+    "text": "现代开源语言模型用旋转位置编码取代了绝对位置编码。",
+    "utterance_id": "sauc_2"
+  },
+  {
+    "seconds": 20.08,
+    "language": "EN",
+    "final": false,
+    "text": "Before.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 20.4,
+    "language": "EN",
+    "final": false,
+    "text": "Before training.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 20.72,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 21.36,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 21.44,
+    "language": "ZH",
+    "final": false,
+    "text": "训练",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 21.52,
+    "language": "ZH",
+    "final": false,
+    "text": "训练前",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 21.52,
+    "language": "ZH",
+    "final": false,
+    "text": "训练前。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 21.52,
+    "language": "ZH",
+    "final": false,
+    "text": "训练前。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.32,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 22.4,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.4,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.4,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.4,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.48,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.48,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.48,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 22.56,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 23.12,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.12,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.12,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.12,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.2,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.2,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.2,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.2,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.28,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员……",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.28,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员……",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 23.36,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 23.6,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its validation.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 23.84,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its validation loss.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 24.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员曾",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员曾预测",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员曾预测。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员曾预测。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 24.24,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its validation loss using.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 24.56,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its validation loss using scaling.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 24.88,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its validation loss using scaling loss.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 25.2,
+    "language": "EN",
+    "final": false,
+    "text": "Before training a flagship model, researchers predicted its validation loss using scaling loss.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 25.28,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了它",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了它的",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了它的验证",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了它的验证损失",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了它的验证损失。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员预测了它的验证损失。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 25.52,
+    "language": "EN",
+    "final": true,
+    "text": "Before training a flagship model, researchers predicted its validation loss using scaling loss.",
+    "utterance_id": "sauc_3",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 26.0,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失预测",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失预测其",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失预测其验证",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失预测其验证损失",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失预测其验证损失。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 26.24,
+    "language": "ZH",
+    "final": true,
+    "text": "在训练旗舰模型之前，研究人员通过缩放损失预测其验证损失。",
+    "utterance_id": "sauc_3"
+  },
+  {
+    "seconds": 28.48,
+    "language": "EN",
+    "final": false,
+    "text": "When?",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 28.72,
+    "language": "EN",
+    "final": false,
+    "text": "When a.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 29.04,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 29.44,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 29.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当……",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 29.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当……时",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 29.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当……时。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 29.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当……时。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 29.68,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 30.0,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits looph.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 30.32,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 30.4,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 30.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 30.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 30.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 30.64,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 31.28,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score, without.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 31.6,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.68,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.68,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.68,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用……",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用……的",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用……的漏洞",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用……的漏洞时",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用……的漏洞时。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用……的漏洞时。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 31.92,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score, without improving.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 32.56,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score, without improving healthfulness.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 32.96,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score, without improving healthfulness.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 32.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞时",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞时，",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞时，没有",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞时，没有。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞时，没有。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.2,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score, without improving healthfulness, we.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 33.52,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score without improving healthfulness, we call.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 33.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.84,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score without improving healthfulness, we call it.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 33.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.92,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.92,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.92,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 33.92,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有提升",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有提升健康",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有提升健康度",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有提升健康度时",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.08,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有提升健康度时。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.08,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用了代理评分中的漏洞，却没有提升健康度时。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.16,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score without improving healthfulness, we call it reward.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 34.48,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score without improving healthfulness, we call it reward hacking.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 34.72,
+    "language": "EN",
+    "final": false,
+    "text": "When a policy exploits loopholes in the proxy score without improving healthfulness, we call it reward hacking.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 34.8,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 34.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却没有",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却没有提升",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却没有提升健康",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却没有提升健康水平",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却没有提升健康水平时",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分的漏洞，却没有提升健康水平时，",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 35.04,
+    "language": "EN",
+    "final": true,
+    "text": "When a policy exploits loopholes in the proxy score without improving healthfulness, we call it reward hacking.",
+    "utterance_id": "sauc_4",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 36.72,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.72,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.72,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.8,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，我们",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，我们称之为",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，我们称之为奖励",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 36.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，我们称之为奖励作弊",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 37.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，我们称之为奖励作弊。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 37.04,
+    "language": "ZH",
+    "final": true,
+    "text": "当一项政策利用代理评分中的漏洞，却没有提升健康水平时，我们称之为奖励作弊。",
+    "utterance_id": "sauc_4"
+  },
+  {
+    "seconds": 37.76,
+    "language": "EN",
+    "final": false,
+    "text": "To.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 38.0,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 38.32,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 38.56,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 38.88,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 39.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 39.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了预防",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 39.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了预防。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 39.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了预防。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 39.28,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 39.92,
+    "language": "ZH",
+    "final": false,
+    "text": "防止",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 39.92,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 40.08,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.08,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.08,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.24,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting, too.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 40.56,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 40.72,
+    "language": "ZH",
+    "final": false,
+    "text": "防止",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.8,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.8,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新后的",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.8,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新后的政策",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.88,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新后的政策出现",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.88,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新后的政策出现偏差",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.88,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新后的政策出现偏差。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 40.96,
+    "language": "ZH",
+    "final": false,
+    "text": "防止更新后的政策出现偏差。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 41.2,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 41.52,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 42.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.08,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.08,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.08,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.08,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离过",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.08,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 42.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离过远",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离过远。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离过远。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 42.48,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 42.8,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a KL.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 42.96,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离过",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离过远",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离过远，",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离过远，我们",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离过远，我们……",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了避免更新后的策略与参考模型偏离过远，我们……",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.44,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a KL divergence.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 43.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.76,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a KL divergence penalty.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 43.84,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了 KL",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了 KL ",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了 KL 散",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了 KL 散度",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了 KL 散度。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略与参考模型偏离过远，我们加入了 KL 散度。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 44.0,
+    "language": "EN",
+    "final": false,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a KL divergence penalty.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 44.4,
+    "language": "EN",
+    "final": true,
+    "text": "To prevent the updated policy from drifting too far from the reference model, we add a KL divergence penalty.",
+    "utterance_id": "sauc_5",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 44.96,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.04,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL ",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL 散",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL 散度",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL 散度惩罚",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.28,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL 散度惩罚项",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.28,
+    "language": "ZH",
+    "final": false,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL 散度惩罚项。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 45.28,
+    "language": "ZH",
+    "final": true,
+    "text": "为了防止更新后的策略偏离参考模型过远，我们加入了 KL 散度惩罚项。",
+    "utterance_id": "sauc_5"
+  },
+  {
+    "seconds": 47.44,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 47.76,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 48.16,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 48.32,
+    "language": "ZH",
+    "final": false,
+    "text": "而",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 48.4,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 48.4,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 48.4,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 48.64,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 49.04,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 49.2,
+    "language": "ZH",
+    "final": false,
+    "text": "而",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 49.28,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 49.28,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是单独",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 49.28,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是单独拟合",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 49.36,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 49.36,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是单独拟合一个",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 49.36,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是单独拟合一个。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 49.44,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是单独拟合一个。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 50.0,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 50.4,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 50.64,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 50.8,
+    "language": "ZH",
+    "final": false,
+    "text": "而",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 50.88,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 50.88,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 50.88,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.04,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独训练",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.04,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独训练一个",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.04,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独训练一个奖励",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.04,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独训练一个奖励模型",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.12,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独训练一个奖励模型。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.12,
+    "language": "ZH",
+    "final": false,
+    "text": "而不是先单独训练一个奖励模型。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 51.28,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 51.6,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 51.92,
+    "language": "ZH",
+    "final": false,
+    "text": "我们",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.0,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 52.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.16,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.16,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.16,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接进行",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.16,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接进行优化",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.24,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接进行优化。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.24,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接进行优化。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.24,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with direct.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 52.8,
+    "language": "ZH",
+    "final": false,
+    "text": "我们",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with direct preference.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以直接",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以直接优化",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以直接优化人类",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以直接优化人类偏好",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以直接优化人类偏好。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 52.96,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，而是可以直接优化人类偏好。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.52,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with direct preference optimization.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 53.76,
+    "language": "ZH",
+    "final": false,
+    "text": "我们",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.84,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.84,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.84,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.84,
+    "language": "EN",
+    "final": false,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with direct preference optimization.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 53.92,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.92,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.92,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 53.92,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.0,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化来",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化来对齐",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化来对齐人类",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化来对齐人类偏好",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化来对齐人类偏好。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.08,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独训练一个奖励模型，而是可以直接通过偏好优化来对齐人类偏好。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.16,
+    "language": "EN",
+    "final": true,
+    "text": "Instead of fitting a separate reward model first, we can optimize human preferences with direct preference optimization.",
+    "utterance_id": "sauc_6",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 54.72,
+    "language": "ZH",
+    "final": false,
+    "text": "我们",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 54.88,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.04,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.04,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化来",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.04,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化来优化",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.04,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化来优化人类",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.12,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化来优化人类偏好",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.12,
+    "language": "ZH",
+    "final": false,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化来优化人类偏好。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 55.12,
+    "language": "ZH",
+    "final": true,
+    "text": "我们无需先单独拟合奖励模型，可直接通过偏好优化来优化人类偏好。",
+    "utterance_id": "sauc_6"
+  },
+  {
+    "seconds": 56.96,
+    "language": "EN",
+    "final": false,
+    "text": "Deep.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 57.28,
+    "language": "EN",
+    "final": false,
+    "text": "Deep sea.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 57.52,
+    "language": "EN",
+    "final": false,
+    "text": "Deep sea drops.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 57.84,
+    "language": "EN",
+    "final": false,
+    "text": "Deep sea drops the.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 58.0,
+    "language": "ZH",
+    "final": false,
+    "text": "深海",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 58.08,
+    "language": "ZH",
+    "final": false,
+    "text": "深海。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 58.08,
+    "language": "ZH",
+    "final": false,
+    "text": "深海。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 58.24,
+    "language": "EN",
+    "final": false,
+    "text": "Deep sea drops the critic.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 58.48,
+    "language": "EN",
+    "final": false,
+    "text": "Deep sea drops the critic network.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 58.8,
+    "language": "ZH",
+    "final": false,
+    "text": "深海",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 58.88,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 59.04,
+    "language": "ZH",
+    "final": false,
+    "text": "深海投放",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 59.04,
+    "language": "ZH",
+    "final": false,
+    "text": "深海投放。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 59.04,
+    "language": "ZH",
+    "final": false,
+    "text": "深海投放。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 59.2,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 59.84,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 60.16,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea ",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.4,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.4,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.4,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家网络",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.4,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家网络，",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.48,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 60.56,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家网络，方式",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.56,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家网络，方式是",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.56,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家网络，方式是……",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.56,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 会丢弃评论家网络，方式是……",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 60.72,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 61.12,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.2,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 61.2,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.2,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.2,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.28,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.28,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.28,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势来",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.28,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势来舍弃",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.36,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势来舍弃评论家",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.36,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势来舍弃评论家网络",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.36,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势来舍弃评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.36,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea通过估计相对优势来舍弃评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 61.36,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each roll.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 61.84,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 62.08,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 62.4,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by using.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 62.72,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by using group.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 62.8,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 62.96,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.04,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.04,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势来",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.04,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势来放弃",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.04,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势来放弃评论家",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.04,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by using group relative.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 63.12,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势来放弃评论家网络",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.12,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势来放弃评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.12,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 通过估计每个内部的相对优势来放弃评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 63.36,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by using group relative policy.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 63.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea ",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.08,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.24,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.24,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.24,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.24,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势来",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势来舍弃",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势来舍弃评论家",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势来舍弃评论家网络",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.32,
+    "language": "EN",
+    "final": false,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by using group relative policy optimization.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 64.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势来舍弃评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.32,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 采用组相对方法，通过估计每次回合内的相对优势来舍弃评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 64.8,
+    "language": "EN",
+    "final": true,
+    "text": "Deep Sea drops the critic network by estimating relative advantages inside each rollout, by using group relative policy optimization.",
+    "utterance_id": "sauc_7",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 65.6,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.76,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.76,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea ",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.76,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.84,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.84,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.84,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.84,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 roll",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout ",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 65.92,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，省去",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.0,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，省去了",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.16,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，省去了评论家",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.16,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，省去了评论家网络",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.16,
+    "language": "ZH",
+    "final": false,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，省去了评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 66.16,
+    "language": "ZH",
+    "final": true,
+    "text": "Deep Sea 算法通过在每次 rollout 中估计相对优势，利用组相对策略优化方法，省去了评论家网络。",
+    "utterance_id": "sauc_7"
+  },
+  {
+    "seconds": 67.84,
+    "language": "EN",
+    "final": false,
+    "text": "By?",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 68.16,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 68.8,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 69.12,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 69.44,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 70.08,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 70.4,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 70.72,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 71.04,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 71.36,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 71.6,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 72.4,
+    "language": "ZH",
+    "final": false,
+    "text": "通过",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 72.48,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling G.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 72.56,
+    "language": "ZH",
+    "final": false,
+    "text": "通过保持",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 72.56,
+    "language": "ZH",
+    "final": false,
+    "text": "通过保持。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 72.56,
+    "language": "ZH",
+    "final": false,
+    "text": "通过保持。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 72.64,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling GPU.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 73.6,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling g p. Use accelerate training.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 73.68,
+    "language": "ZH",
+    "final": false,
+    "text": "通过",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内，",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.76,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内，通过",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内，通过平铺",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内，通过平铺 G",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内，通过平铺 G。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过将中间注意力块保持在快速斜坡内，通过平铺 G。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 73.92,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling g p. Use accelerate training with.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 74.24,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling g P. Use accelerate training with flash.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 74.56,
+    "language": "EN",
+    "final": false,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling g P. Use accelerate training with flash attention.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 75.12,
+    "language": "EN",
+    "final": true,
+    "text": "By keeping intermediate attention blocks inside fast ramp, by a tiling g P. Use accelerate training with flash attention.",
+    "utterance_id": "sauc_8",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 75.6,
+    "language": "ZH",
+    "final": false,
+    "text": "通过",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.84,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.92,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.92,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.92,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 75.92,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.0,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.0,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.0,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.0,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.08,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 Flash",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.08,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 FlashAttention",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.16,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 FlashAttention ",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.16,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 FlashAttention 加速",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.16,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 FlashAttention 加速训练",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.16,
+    "language": "ZH",
+    "final": false,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 FlashAttention 加速训练。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 76.16,
+    "language": "ZH",
+    "final": true,
+    "text": "通过在快速斜坡内保留中间注意力块，通过平铺 g P。使用 FlashAttention 加速训练。",
+    "utterance_id": "sauc_8"
+  },
+  {
+    "seconds": 78.0,
+    "language": "EN",
+    "final": false,
+    "text": "During.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 78.4,
+    "language": "EN",
+    "final": false,
+    "text": "During long.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 78.72,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 79.04,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto Reg.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 79.28,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 79.36,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 79.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在漫长",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 79.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在漫长的",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 79.36,
+    "language": "ZH",
+    "final": false,
+    "text": "在漫长的……",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 79.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在漫长的……期间",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 79.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在漫长的……期间",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 79.68,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 80.0,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 80.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归过程",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归过程中",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归过程中。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 80.24,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归过程中。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.44,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.68,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.68,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.68,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成过程",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.68,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成过程中",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.68,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成过程中。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.68,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成过程中。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 81.92,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation states.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 82.24,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation states[UNK].",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 82.48,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 82.88,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids re.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 83.2,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids recomput.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 83.52,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids recomputation through.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 83.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成状态",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成状态下",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成状态下。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.76,
+    "language": "ZH",
+    "final": false,
+    "text": "在长时间的自回归生成状态下。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 83.92,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids recomputation through a key.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 84.48,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids recomputation through a key value cache.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 84.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.64,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可避免",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可避免重复",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可避免重复计算",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可避免重复计算。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可避免重复计算。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 84.72,
+    "language": "EN",
+    "final": false,
+    "text": "During long auto regressive generation, storing past attention states avoids recomputation through a key value cache.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 85.2,
+    "language": "EN",
+    "final": true,
+    "text": "During long auto regressive generation, storing past attention states avoids recomputation through a key value cache.",
+    "utterance_id": "sauc_9",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 86.0,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值缓存",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.08,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值缓存避免",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值缓存避免重复",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值缓存避免重复计算",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.16,
+    "language": "ZH",
+    "final": false,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值缓存避免重复计算。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 86.24,
+    "language": "ZH",
+    "final": true,
+    "text": "在长序列自回归生成过程中，存储过去的注意力状态可以通过键值缓存避免重复计算。",
+    "utterance_id": "sauc_9"
+  },
+  {
+    "seconds": 88.32,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 88.64,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by?",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 88.96,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 89.28,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 89.36,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 89.6,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来源",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 89.6,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来源？",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 89.6,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来源？",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 89.6,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 90.16,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 90.24,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages, and.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 90.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 90.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 90.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 90.32,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 90.32,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 90.56,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 90.88,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 91.12,
+    "language": "ZH",
+    "final": false,
+    "text": "受",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页的",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页的启发",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页的启发，",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.2,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页的启发，以及",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.28,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页的启发，以及。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.28,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页的启发，以及。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 91.84,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, v.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 92.08,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.16,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.16,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.16,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.16,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, VLL.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 92.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存页和",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存页和操作系统",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存页和操作系统。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.24,
+    "language": "ZH",
+    "final": false,
+    "text": "灵感来自虚拟内存页和操作系统。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 92.48,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 92.8,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 93.12,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 93.36,
+    "language": "ZH",
+    "final": false,
+    "text": "受",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.44,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.44,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.44,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的启发",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的启发，",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的启发，V",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的启发，VLL",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.52,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的启发，VLL。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.6,
+    "language": "ZH",
+    "final": false,
+    "text": "受虚拟内存页和操作系统的启发，VLL。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 93.76,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory fragmentation.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 94.08,
+    "language": "ZH",
+    "final": false,
+    "text": "v",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.08,
+    "language": "ZH",
+    "final": false,
+    "text": "vll",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.08,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.08,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm ",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，消除",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.16,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，消除了",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.32,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，消除了内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.32,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，消除了内存浪费",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.32,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，消除了内存浪费。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.32,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴了虚拟内存页和操作系统的思想，消除了内存浪费。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 94.4,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory fragmentation using.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 94.72,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory fragmentation using page.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 95.04,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory fragmentation using page detention.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 95.12,
+    "language": "ZH",
+    "final": false,
+    "text": "v",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vll",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm ",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.2,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.28,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.28,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.28,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，消除",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.28,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，消除了",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.36,
+    "language": "EN",
+    "final": false,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory fragmentation using page detention.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 95.44,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，消除了内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.44,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，消除了内存碎片",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.44,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，消除了内存碎片。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.44,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计思路，消除了内存碎片。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 95.76,
+    "language": "EN",
+    "final": true,
+    "text": "Inspired by virtual memory pages and operating systems, vllm eliminates memory fragmentation using page detention.",
+    "utterance_id": "sauc_10",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 96.64,
+    "language": "ZH",
+    "final": false,
+    "text": "v",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vll",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm ",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.72,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.8,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.8,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.8,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.8,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.88,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留机制",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.88,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留机制消除",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.88,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留机制消除内存",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.88,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留机制消除内存碎片",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.96,
+    "language": "ZH",
+    "final": false,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留机制消除内存碎片。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 96.96,
+    "language": "ZH",
+    "final": true,
+    "text": "vllm 借鉴虚拟内存页和操作系统的设计，通过分页拘留机制消除内存碎片。",
+    "utterance_id": "sauc_10"
+  },
+  {
+    "seconds": 98.56,
+    "language": "EN",
+    "final": false,
+    "text": "To.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 98.88,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 99.44,
+    "language": "ZH",
+    "final": false,
+    "text": "加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 99.52,
+    "language": "ZH",
+    "final": false,
+    "text": "加快速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 99.52,
+    "language": "ZH",
+    "final": false,
+    "text": "加快速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 99.52,
+    "language": "ZH",
+    "final": false,
+    "text": "加快速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 99.52,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 99.84,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 100.16,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 100.4,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 100.72,
+    "language": "ZH",
+    "final": false,
+    "text": "加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 100.8,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 100.8,
+    "language": "ZH",
+    "final": false,
+    "text": "加快解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 100.8,
+    "language": "ZH",
+    "final": false,
+    "text": "加快解码速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 100.8,
+    "language": "ZH",
+    "final": false,
+    "text": "加快解码速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 100.8,
+    "language": "ZH",
+    "final": false,
+    "text": "加快解码速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在不",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.52,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的前提下",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的前提下加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的前提下加快解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的前提下加快解码速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的前提下加快解码速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.6,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出的前提下加快解码速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 101.76,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 102.32,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 102.48,
+    "language": "ZH",
+    "final": false,
+    "text": "在",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的前提下",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.56,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的前提下加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.72,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 102.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的前提下加快解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的前提下加快解码速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的前提下加快解码速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 102.72,
+    "language": "ZH",
+    "final": false,
+    "text": "在不改变输出分布的前提下加快解码速度。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 103.04,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 103.36,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 104.0,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 104.08,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.16,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.24,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.24,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，一种",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.24,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，一种快速",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.24,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，一种快速的",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.32,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 104.32,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，一种快速的……",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.32,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，一种快速的……",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 104.64,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 104.96,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for speculative.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 105.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for speculative decoding.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.6,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.68,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会提出",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会提出候选",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.76,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会提出候选词",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.92,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会提出候选词元",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.92,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会提出候选词元。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.92,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的情况下加快解码速度，快速草稿模型会提出候选词元。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 105.92,
+    "language": "EN",
+    "final": false,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for speculative decoding.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 106.32,
+    "language": "EN",
+    "final": true,
+    "text": "To speed up decoding without changing the output distribution, a fast draft model proposes tokens for speculative decoding.",
+    "utterance_id": "sauc_11",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 107.12,
+    "language": "ZH",
+    "final": false,
+    "text": "为",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.2,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.28,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.36,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码生成",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码生成候选",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码生成候选词",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码生成候选词元",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.52,
+    "language": "ZH",
+    "final": false,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码生成候选词元。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 107.52,
+    "language": "ZH",
+    "final": true,
+    "text": "为了在不改变输出分布的前提下加快解码速度，快速草稿模型会为投机解码生成候选词元。",
+    "utterance_id": "sauc_11"
+  },
+  {
+    "seconds": 109.04,
+    "language": "EN",
+    "final": false,
+    "text": "When.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 109.28,
+    "language": "EN",
+    "final": false,
+    "text": "When G.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 109.6,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 109.84,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 110.16,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 110.16,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 110.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 G",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 110.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 G.",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 110.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 G.",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 110.48,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 111.2,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 111.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 111.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 111.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU ",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 111.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 111.36,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存……",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 111.44,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存……",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 111.52,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 111.84,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 111.92,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张时",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.16,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root Ra.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 112.48,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the print rained weights.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 112.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张时，",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张时，我们",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张时，我们会",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张时，我们会。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.56,
+    "language": "ZH",
+    "final": false,
+    "text": "当显存紧张时，我们会。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 112.8,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the print rained weights and.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 113.12,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 113.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU ",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.28,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.36,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.44,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 113.44,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.44,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.44,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结预",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.44,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结预训练",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结预训练权重",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结预训练权重。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.52,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结预训练权重。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 113.68,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 114.08,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 114.32,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrix.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 114.72,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrixes.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 114.88,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU ",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 114.96,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrixes via a low.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.04,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调后的",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调后的权重",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调后的权重进行",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调后的权重进行调整",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调后的权重进行调整。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.2,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们会冻结根节点的训练权重，只对微调后的权重进行调整。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 115.36,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrixes via a low rank.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 116.0,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrixes via a low rank adaptation.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 116.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU ",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.32,
+    "language": "EN",
+    "final": false,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrixes via a low rank adaptation.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 116.32,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.32,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.32,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.32,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.4,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.4,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.4,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.4,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩分解",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.48,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩分解找到",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 116.56,
+    "language": "EN",
+    "final": true,
+    "text": "When GPU memory is tight, we freeze the root rained weights and find tuned small rank matrixes via a low rank adaptation.",
+    "utterance_id": "sauc_12",
+    "is_snapshot": true
+  },
+  {
+    "seconds": 117.68,
+    "language": "ZH",
+    "final": false,
+    "text": "当",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU ",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.76,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 117.84,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.0,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优后的",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优后的小",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优后的小秩",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优后的小秩矩阵",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": false,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优后的小秩矩阵。",
+    "utterance_id": "sauc_12"
+  },
+  {
+    "seconds": 118.24,
+    "language": "ZH",
+    "final": true,
+    "text": "当 GPU 显存紧张时，我们冻结预训练的根权重，并通过低秩适配找到调优后的小秩矩阵。",
+    "utterance_id": "sauc_12"
+  }
+]

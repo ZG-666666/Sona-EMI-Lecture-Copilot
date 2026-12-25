@@ -1,7 +1,6 @@
 .env
 data/*.db*
 data/*redeem*.csv
-data/benchmark/traces/
 __pycache__/
 *.pyc
 .pytest_cache/
